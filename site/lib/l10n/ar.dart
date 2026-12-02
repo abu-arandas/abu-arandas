@@ -622,4 +622,6 @@ const ar = <String, String>{
   'A new platform or app for our company': 'منصة أو تطبيق جديد لشركتنا',
   'An AI agent or automation': 'وكيل ذكاء اصطناعي أو أتمتة',
   'Fixing or upgrading our current system': 'إصلاح نظامنا الحالي أو تطويره',
+  'Services': 'خدماتنا',
+  'Tell us what your company needs. We answer on WhatsApp within one working day.': 'أخبرنا بما تحتاجه شركتك. نردّ على واتساب خلال يوم عمل واحد.',
 };
