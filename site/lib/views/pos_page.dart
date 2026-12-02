@@ -8,7 +8,7 @@ import '../widgets/blocks.dart';
 import '../widgets/motion.dart';
 import '../widgets/site_scaffold.dart';
 
-/// Zirr POS: the till for shops, cafés and restaurants, set up in the shop for one price. Its public demo runs in the
+/// Zirr POS: the till for retail and food groups, piloted in one branch, then rolled out and quoted per branch. Its public demo runs in the
 /// browser with nothing to install.
 class PosPage extends StatelessWidget {
   const PosPage({super.key});
@@ -18,9 +18,9 @@ class PosPage extends StatelessWidget {
     current: Routes.pos,
     sections: [
       const PageHero(
-        eyebrow: 'Zirr POS · for shops, cafés and restaurants',
+        eyebrow: 'Zirr POS · for retail and food groups',
         title: 'A till that keeps selling when the internet drops',
-        body: 'Zirr POS saves every sale on the device first, so the queue keeps moving offline. Barcodes, split payments, shifts, stock and, for cafés, tables and a kitchen screen. We install it in your shop for one price, with no monthly fee.',
+        body: 'Zirr POS saves every sale on the device first, so the queue keeps moving offline. Barcodes, split payments, shifts, stock and, for restaurants, tables and a kitchen screen. We set it up in each of your branches and train your staff.',
         actions: Content.posLinks,
         image: 'assets/images/pos-register.png',
       ),
@@ -37,7 +37,7 @@ class PosPage extends StatelessWidget {
                 children: [
                   const Eyebrow('Set up for you'),
                   const SizedBox(height: 8),
-                  Text('What we do in your shop'.tr, style: Theme.of(context).textTheme.headlineMedium),
+                  Text('What we do in each branch'.tr, style: Theme.of(context).textTheme.headlineMedium),
                   const SizedBox(height: 24),
                   const CheckList(Content.posInTheBox),
                 ],
@@ -51,12 +51,15 @@ class PosPage extends StatelessWidget {
         ),
       ),
       const PageSection(
-        eyebrow: 'Pricing',
-        title: 'Try it free, then pay once',
-        subtitle: 'Prices are for shops in Amman and include the setup visit. Outside Amman, ask us on WhatsApp.',
+        eyebrow: 'Ways to start',
+        title: 'Pilot it in one branch, then roll it out',
+        subtitle: 'Company prices depend on the number of branches and tills. Book a demo and you get a written quote.',
         child: OfferGrid(Content.posOffers, highlight: 1),
       ),
-      const CallToAction(title: 'Want to see it on your counter?', body: 'We show you the till on a call, or at your shop in Amman, in Arabic or English.'),
+      const CallToAction(
+        title: 'Want to see it in your branches?',
+        body: 'We show you the till on a call, or at one of your branches in Amman, in Arabic or English.',
+      ),
     ],
   );
 }

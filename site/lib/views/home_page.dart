@@ -18,23 +18,23 @@ class HomePage extends StatelessWidget {
     current: Routes.home,
     sections: [
       const PageHero(
-        eyebrow: 'Arandas Tech · software company in Amman',
-        title: 'Software for businesses that work in Arabic and English',
-        body: 'We build Flutter apps for companies and agencies, and we make Zirr, our own line of software that shops run on: the till, the stock, the online store.',
-        actions: [SiteLink('See our Flutter services', Routes.services), SiteLink('Meet Zirr', Routes.zirr)],
+        eyebrow: 'Arandas Tech · Build. Fix. Automate.',
+        title: 'Software that runs your company, in Arabic and English',
+        body: 'We build custom platforms and AI agents for companies and multi-branch businesses, fix and upgrade the systems you already run, and make Zirr, our ERP, point of sale and commerce suite.',
+        actions: [SiteLink('See our services', Routes.services), SiteLink('Meet Zirr', Routes.zirr)],
         image: 'assets/images/zirr-retail.jpg',
       ),
       const _Stats(),
-      const PageSection(eyebrow: 'What we do', title: 'Three ways to work with us', child: FeatureGrid(Content.services)),
+      const PageSection(eyebrow: 'What we do', title: 'Four ways we help companies', child: FeatureGrid(Content.services, columns: 4)),
       PageSection(
         tinted: true,
         eyebrow: 'Our products',
-        title: 'Zirr, our software for shops',
-        subtitle: 'Four products from one team, built and checked to the same bar as our client work, in Arabic and English.',
+        title: 'Zirr, our business suite',
+        subtitle: 'Ready-made systems for retail and food groups with several branches: ERP, point of sale and online commerce, in Arabic and English.',
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            GridRow(gutter: 20, children: [for (final product in Content.zirrProducts) GridCol(md: 6, lg: 3, child: CaseStudyCard(product, hasPage: false))]),
+            GridRow(gutter: 20, children: [for (final product in Content.zirrProducts) GridCol(md: 6, lg: 4, child: CaseStudyCard(product, hasPage: false))]),
             const SizedBox(height: 24),
             const LinkButtons([SiteLink('Meet Zirr', Routes.zirr)]),
           ],
@@ -42,8 +42,8 @@ class HomePage extends StatelessWidget {
       ),
       const PageSection(
         eyebrow: 'Our quality bar',
-        title: 'What every project ships with',
-        subtitle: 'The same rules hold for our own products and for the apps we build for you.',
+        title: 'What every system ships with',
+        subtitle: 'The same rules hold for our own products and for the systems we build for you.',
         child: FeatureGrid(Content.qualityBar),
       ),
       PageSection(

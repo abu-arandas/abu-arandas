@@ -17,9 +17,9 @@ class RetailPage extends StatelessWidget {
     current: Routes.retail,
     sections: [
       PageHero(
-        eyebrow: 'Zirr Retail · for fashion retail',
-        title: 'Your online shop, tills and stock in one Flutter app',
-        body: 'Zirr Retail runs a fashion retailer end to end: the website, a point of sale in every branch, stock across stores, purchasing and the books, on one Supabase database. Buy the source code and ship it under your brand.',
+        eyebrow: 'Zirr Retail · ERP for retail companies',
+        title: 'Your branches, stock, online shop and books in one system',
+        body: 'Zirr Retail runs a retail company end to end: a point of sale in every branch, stock across the warehouse and stores, purchasing, staff, the books and the online shop, on one database. We run it for you, or license the code to your developers.',
         actions: Content.retailLinks.take(2).toList(),
         image: 'assets/images/zirr-retail.jpg',
       ),
@@ -47,13 +47,13 @@ class RetailPage extends StatelessWidget {
         ),
       ),
       PageSection(
-        eyebrow: 'Pricing',
-        title: 'Pay once for the code, or let us run it for you',
-        subtitle: 'Licences are paid through PayPal. Within 24 hours you get the latest version by email, with your licence inside.',
+        eyebrow: 'Ways to get it',
+        title: 'We run it for you, or your developers do',
+        subtitle: 'We set it up and run it for your company, quoted by the number of branches. Code licences are paid through PayPal and arrive by email within 24 hours.',
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const OfferGrid(Content.retailOffers, highlight: 1),
+            const OfferGrid(Content.retailOffers, highlight: 2),
             const SizedBox(height: 16),
             LinkButtons([Content.retailLinks.last]),
           ],

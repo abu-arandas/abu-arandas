@@ -9,45 +9,59 @@ class Content {
   // ---------------------------------------------------------------- Home
 
   static const homeStats = [
-    ('2021', 'building Flutter apps for clients'),
-    ('4', 'products in our Zirr line for shops'),
+    ('2021', 'building business apps for clients'),
+    ('4', 'platforms from one codebase: Android, iOS, web and desktop'),
+    ('3', 'Zirr products live: ERP, point of sale and commerce'),
     ('2', 'languages in every build, Arabic and English'),
-    ('0', 'analyzer issues, the only number CI accepts'),
   ];
 
+  /// The four ways a company works with us, on the home page: build, fix, automate, or run on Zirr.
   static const services = [
-    Feature(Glyph.phone, 'Flutter apps for your business', 'Android, iPhone and web apps on Flutter and Supabase, from the first screen to the store listing.'),
     Feature(
-      Glyph.team,
-      'White-label Flutter team',
-      'We build your clients’ apps under your agency’s name, on your timeline, and stay invisible unless you want us in the room.',
+      Glyph.phone,
+      'Custom platforms',
+      'Customer apps, staff apps, client portals and internal systems for Android, iOS, web and desktop, from one codebase.',
     ),
-    Feature(Glyph.store, 'Zirr, our software for shops', 'An online store, a back office, a till and a starter for new apps, made and supported by us.'),
+    Feature(
+      Glyph.chat,
+      'AI agents and automation',
+      'Agents that answer customers, qualify leads, read documents and write reports, connected to your own data and tools.',
+    ),
+    Feature(
+      Glyph.test,
+      'System rescue and upgrades',
+      'Audits, fixes and new features for the system you already run, or a move from an old one to a modern stack.',
+    ),
+    Feature(Glyph.store, 'Zirr for companies with branches', 'Our ready-made ERP, point of sale and commerce suite, set up and supported by us.'),
   ];
 
   // ---------------------------------------------------------------- Services
 
-  /// What the services page offers, to businesses and agencies alike.
+  /// What the services page offers: build, fix and automate, then stay on after launch.
   static const flutterServices = [
-    Feature(Glyph.phone, 'Mobile apps', 'Android and iPhone apps in Flutter, from the first sketch to the App Store and Google Play.'),
-    Feature(Glyph.chart, 'Web apps and dashboards', 'Back offices, portals and dashboards in Flutter Web, or React and TypeScript when it fits better.'),
-    Feature(Glyph.lock, 'Supabase backends', 'Sign-in, roles, storage and a PostgreSQL database with row-level security and SQL tests.'),
-    Feature(Glyph.store, 'Online stores', 'A shop with its back office, payments and stock, starting from Zirr so you pay for less.'),
-    Feature(Glyph.chat, 'AI features', 'Assistants, product writers and photo tools added to the app you already have.'),
-    Feature(Glyph.test, 'Review and rescue', 'An audit of a Flutter app that is late, slow or hard to change, and the fixes if you want them.'),
+    Feature(
+      Glyph.phone,
+      'Custom platforms',
+      'A customer app, staff app, client portal or internal tool for Android, iOS, web and desktop, built once in Flutter.',
+    ),
+    Feature(Glyph.chart, 'Web apps and dashboards', 'Back offices, portals and management dashboards in Flutter Web, or React when it fits better.'),
+    Feature(
+      Glyph.chat,
+      'AI agents',
+      'Agents that answer customers, qualify leads, process documents and write reports, wired to your CRM, ERP, email and chat.',
+    ),
+    Feature(Glyph.test, 'System rescue', 'A code audit, then the fixes: bugs, speed, security and the features your team has been waiting for.'),
+    Feature(Glyph.rocket, 'Modernization', 'A move from an old system or a pile of spreadsheets to a modern stack, with your data brought across.'),
+    Feature(Glyph.handshake, 'Support and maintenance', 'Monthly plans for monitoring, updates, store releases, small improvements and priority fixes.'),
   ];
 
   static const qualityBar = [
-    Feature(Glyph.code, 'Zero analyzer issues', 'Strict lint rules on every project, checked by CI on every pull request.'),
-    Feature(
-      Glyph.test,
-      'Checked on every change',
-      'CI checks the format, the analyzer, the folder rules, the Arabic and the database rules before anything merges.',
-    ),
+    Feature(Glyph.phone, 'One codebase, every platform', 'Android, iOS, web and desktop from one Flutter project: one team and one budget instead of four.'),
+    Feature(Glyph.test, 'Checked on every change', 'Automated checks on the code, the Arabic and the database rules run before anything reaches your users.'),
     Feature(Glyph.shield, 'Secure by default', 'Row-level security on every Supabase table, with SQL tests that fail when a policy leaks.'),
-    Feature(Glyph.language, 'Arabic and English', 'Right-to-left layouts and a check that fails the build when a screen misses its Arabic.'),
-    Feature(Glyph.brand, 'One-file rebrand', 'Name, colours and font live in one file, so a product ships under your brand in an afternoon.'),
-    Feature(Glyph.docs, 'Documented', 'A README, an architecture guide and setup steps a new developer can follow alone.'),
+    Feature(Glyph.language, 'Arabic and English', 'Right-to-left layouts done properly from day one, not patched in later.'),
+    Feature(Glyph.code, 'Code you own', 'You own the code you pay for, with its history, its docs and setup steps your own team can follow.'),
+    Feature(Glyph.calendar, 'Partners after launch', 'A monthly plan keeps your system updated, monitored and growing after the handover.'),
   ];
 
   // ---------------------------------------------------------------- Agencies
@@ -62,57 +76,72 @@ class Content {
   ];
 
   static const agencyIncludes = [
-    'Flutter apps for Android, iPhone and the web',
-    'Supabase backends with row-level security',
-    'Arabic and English, right to left',
-    'Weekly builds you can show your client',
-    'Source code and store builds under your name',
+    'A written scope and a fixed quote',
+    'Screens approved before any code is written',
+    'A working build every week on a live link',
+    'Tested on phone, tablet, web and desktop',
+    'Source code, docs and training for your team',
   ];
 
   static const agencyOffers = [
     Offer(
       name: 'Project',
       price: 'Fixed price',
-      summary: 'A defined app, quoted once, delivered in sprints.',
+      summary: 'A platform, agent or upgrade with a defined scope, quoted once and delivered in stages.',
       points: [
         'A written scope and a fixed quote',
-        'A demo on a test link every week',
-        'Store builds, source code and docs at handover',
+        'A demo on a live link every week',
+        'Source code, docs and team training at handover',
         '30 days of fixes after launch',
       ],
     ),
     Offer(
-      name: 'Monthly team',
+      name: 'Monthly plan',
       price: 'Monthly',
-      summary: 'Reserved Flutter days every month for your agency’s pipeline.',
-      points: ['Days reserved for you each month', 'Work on any of your clients’ apps', 'A shared board and a weekly call', 'Cancel with a month’s notice'],
+      summary: 'Support, maintenance and new features for a system that is already live.',
+      points: [
+        'Monitoring, updates and store releases',
+        'Reserved days for improvements each month',
+        'Priority fixes and a weekly call',
+        'Cancel with a month’s notice',
+      ],
     ),
     Offer(
-      name: 'Review and rescue',
+      name: 'System audit',
       price: 'Fixed price',
-      summary: 'An audit of a Flutter app that is late, slow or hard to change.',
+      summary: 'An audit of a system that is slow, unstable or hard to change.',
       points: [
         'A written report in five working days',
-        'Lints, tests, security and architecture',
+        'Code, security, performance and architecture',
         'A plan, in order, to fix what matters',
         'Optional: we do the fixes',
       ],
     ),
   ];
 
+  /// How every project runs, from the first call to support after launch.
   static const agencySteps = [
-    Feature(Glyph.handshake, 'Brief and NDA', 'Send the brief on WhatsApp or by email. We sign an NDA first if you need one.'),
-    Feature(Glyph.docs, 'Estimate in two working days', 'A written scope, the screens, a timeline and a price.'),
-    Feature(Glyph.rocket, 'Weekly demos', 'Each week you get a working build on a test link to show your client.'),
-    Feature(Glyph.code, 'Handover', 'Source code, store builds, docs and a walkthrough, all under your name.'),
+    Feature(Glyph.handshake, 'Discover', 'A free call to understand your business and the problem, then a written scope and a fixed quote.'),
+    Feature(Glyph.brand, 'Design', 'Screens and user flows approved by your team before any code is written.'),
+    Feature(Glyph.code, 'Build', 'A working build every week on a live preview link.'),
+    Feature(Glyph.test, 'Test', 'On phone, tablet, web and desktop, in Arabic and English.'),
+    Feature(Glyph.rocket, 'Launch', 'Store release, hosting, handover and training for your team.'),
+    Feature(Glyph.calendar, 'Support', 'An optional monthly plan for updates, fixes and new features.'),
   ];
 
   static const agencyFaqs = [
     Faq('Who owns the code?', 'You do, for the work you pay for. Our own products, the Zirr line, are licensed to you instead.'),
-    Faq('Will you talk to our client?', 'Only if you want us to. By default we talk to you, and your client never sees our name.'),
+    Faq(
+      'Can you work on the system we already have?',
+      'Yes. We start with a written audit, then fix it, extend it or move it to a modern stack, bringing your data across.',
+    ),
+    Faq(
+      'What can an AI agent do for us?',
+      'Repetitive work with clear rules: answering common customer questions, sorting and qualifying leads, reading invoices and documents, and drafting reports from your data. Your team stays in charge of the decisions.',
+    ),
+    Faq('How do you charge?', 'A fixed price per project, or a monthly plan for support and new features. Send a brief and you get a written quote.'),
+    Faq('Do you work with agencies?', 'Yes. We build under your agency’s name, and your client never sees ours unless you want them to.'),
     Faq('What time zone do you work in?', 'Amman, UTC+3, which overlaps the whole working day in the Gulf and most of it in Europe.'),
-    Faq('How do you charge?', 'A fixed price per project, or a monthly fee for reserved days. Ask on WhatsApp for current rates.'),
-    Faq('Do you only do Flutter?', 'Flutter and Supabase are what we do best. We also build web apps in React and TypeScript.'),
   ];
 
   // ---------------------------------------------------------------- The Zirr line
@@ -122,8 +151,8 @@ class Content {
     CaseStudy(
       slug: 'zirr-retail',
       title: 'Zirr Retail',
-      sector: 'Retail ERP',
-      summary: 'One app for a clothing store: the online shop, a till in every branch, stock, buying and the books, sold as source code.',
+      sector: 'ERP for retail',
+      summary: 'ERP for retail companies: stock across the warehouse and every branch, buying, staff, the books and an online shop, on one database.',
       challenge: '',
       built: [],
       results: [],
@@ -135,7 +164,7 @@ class Content {
       slug: 'zirr-pos',
       title: 'Zirr POS',
       sector: 'Point of sale',
-      summary: 'A point of sale for shops, cafés and restaurants that saves every sale on the device first, so the till keeps selling when the internet drops.',
+      summary: 'Point of sale for retail and food groups. Every sale is saved on the device first, so each branch keeps selling when the internet drops.',
       challenge: '',
       built: [],
       results: [],
@@ -146,8 +175,9 @@ class Content {
     CaseStudy(
       slug: 'zirr-boutique',
       title: 'Zirr Boutique',
-      sector: 'Online store',
-      summary: 'A fashion storefront with its own admin panel for a brand that sells online: colour and size variants, promotion codes and card checkout.',
+      sector: 'Commerce',
+      summary:
+          'Online commerce for fashion brands: an editorial store with colour and size variants, promotions, card checkout and a back office for the team.',
       challenge: '',
       built: [],
       results: [],
@@ -155,20 +185,9 @@ class Content {
       image: 'assets/images/zirr-boutique.jpg',
       links: [SiteLink('See Zirr Boutique', Routes.boutique)],
     ),
-    CaseStudy(
-      slug: 'zirr-starter',
-      title: 'Zirr Starter',
-      sector: 'App template',
-      summary: 'The Flutter and Supabase template every Arandas Tech app starts from: sign-in, roles, Arabic and English, CI and docs on day one.',
-      challenge: '',
-      built: [],
-      results: [],
-      stack: ['Flutter', 'GetX', 'Supabase'],
-      links: [SiteLink('Read how we use it', '${Routes.work}/starter')],
-    ),
   ];
 
-  /// Why shops pick Zirr, on the Zirr page.
+  /// Why companies pick Zirr, on the Zirr page.
   static const zirrReasons = [
     Feature(Glyph.language, 'Arabic first, English too', 'Every screen, receipt and email in both languages, right to left where it should be.'),
     Feature(
@@ -176,31 +195,34 @@ class Content {
       'Ready for Jordan',
       'Jordanian dinars and the personal data protection law in every product, and JoFotara e-invoices in Zirr Retail.',
     ),
-    Feature(Glyph.pos, 'Keeps selling offline', 'The till saves each sale on the device first and sends it when the internet is back.'),
-    Feature(Glyph.code, 'Code you can own', 'Buy the source code with a licence, or let us set it up and run it for you.'),
+    Feature(Glyph.pos, 'Branches keep selling offline', 'Each till saves its sales on the device first and sends them when the internet is back.'),
+    Feature(Glyph.code, 'Run by us, or by your team', 'We set Zirr up and run it for you, or license the source code to your own developers.'),
     Feature(Glyph.handshake, 'People you can call', 'Made in Amman by Arandas Tech. Ask on WhatsApp and a developer answers.'),
     Feature(Glyph.shield, 'Your data stays yours', 'Row-level security on every table, with SQL tests that fail when a rule leaks.'),
   ];
 
-  /// The shop finder on the Zirr page: what the visitor runs, and the Zirr product that fits it, by its slug in
+  /// The finder on the Zirr page: what the visitor's company runs, and the Zirr product that fits it, by its slug in
   /// [zirrProducts]. Each answer says why in one line.
   static const zirrFits = [
-    ZirrFit('A café or restaurant', slug: 'zirr-pos', why: 'Tables, open tabs, a kitchen screen and a QR menu, on a till that keeps selling offline.'),
-    ZirrFit('A shop with one or two tills', slug: 'zirr-pos', why: 'Barcodes, split payments, shifts and stock, installed on your PC in Amman.'),
-    ZirrFit('Clothing stores and a website', slug: 'zirr-retail', why: 'The online shop, a till in every branch and one stock ledger behind them.'),
     ZirrFit(
-      'A fashion brand that sells online',
-      slug: 'zirr-boutique',
-      why: 'An editorial store with colour and size variants, promotion codes and card checkout.',
+      'Retail stores and a warehouse',
+      slug: 'zirr-retail',
+      why: 'One stock ledger for the warehouse and every branch, with transfers, purchase orders, the books and an online shop.',
     ),
-    ZirrFit('An agency building apps', slug: 'zirr-starter', why: 'Start every client app with sign-in, roles, Arabic and CI already done.'),
+    ZirrFit(
+      'Restaurants or cafés in several branches',
+      slug: 'zirr-pos',
+      why: 'Tables, open tabs, a kitchen screen and a QR menu, on tills that keep selling offline.',
+    ),
+    ZirrFit('Tills in several shops', slug: 'zirr-pos', why: 'Barcodes, split payments, shifts and stock, installed and set up in each branch.'),
+    ZirrFit('A brand that sells online', slug: 'zirr-boutique', why: 'An editorial store with colour and size variants, promotion codes and card checkout.'),
   ];
 
-  /// What shops ask before they buy, on the Zirr page. Every answer is true of the products as they are.
+  /// What companies ask before they choose, on the Zirr page. Every answer is true of the products as they are.
   static const zirrFaqs = [
     Faq(
-      'Can I try it before I pay?',
-      'Yes. Zirr POS has a free 14-day trial in your shop, and you can open Zirr POS, the Zirr Retail shop and the Zirr Boutique store online right now, with nothing to install.',
+      'Can we try it before we pay?',
+      'Yes. Zirr POS has a free 14-day pilot in one of your branches, and you can open Zirr POS, the Zirr Retail shop and the Zirr Boutique store online right now, with nothing to install.',
     ),
     Faq(
       'What happens when the internet drops?',
@@ -211,15 +233,12 @@ class Content {
       'Does it send e-invoices to JoFotara?',
       'Zirr Retail sends every sale to Jordan’s national e-invoicing system, with its QR code on the receipt. For Zirr POS or Zirr Boutique, ask us about adding it.',
     ),
+    Faq('What is coming next?', 'Zirr Invoice, for e-invoicing through JoFotara, is in development. Zirr HR and Zirr CRM follow it.'),
     Faq(
-      'Do I own the code?',
-      'A licence gives you the full source code to use and change for the shops it covers. The product itself stays ours, so we can keep improving it for everyone.',
+      'Who owns the code?',
+      'When we run Zirr for you, your data is yours and you can take it with you. A licence gives your developers the full source code for the company it covers; the product itself stays ours, so we can keep improving it.',
     ),
-    Faq(
-      'What if it does not work for me?',
-      'If a licence does not install or work as described and we cannot fix it within 14 days of your purchase, we refund you in full.',
-    ),
-    Faq('Who helps us after we buy?', 'We do, from Amman. Message us on WhatsApp and a developer answers, in Arabic or English.'),
+    Faq('Who helps us after we start?', 'We do, from Amman. Message us on WhatsApp and a developer answers, in Arabic or English.'),
   ];
 
   // ---------------------------------------------------------------- Zirr POS
@@ -234,32 +253,32 @@ class Content {
   ];
 
   static const posInTheBox = [
-    'Installed on your Windows PC, or opened in any browser',
+    'Installed on each branch’s Windows PC, or opened in any browser',
     'Your menu or products set up in Arabic and English',
-    'Your receipt printer connected, with Arabic receipts',
+    'Receipt printers connected, with Arabic receipts',
     'Staff accounts with their own PINs and a manager override',
-    'Training for your team at your shop',
+    'Training for the team in each branch',
   ];
 
   static const posOffers = [
     Offer(
-      name: 'Free trial',
+      name: 'Free pilot',
       price: 'Free for 14 days',
-      summary: 'Try it in your shop before you pay anything.',
-      points: ['We install it on your PC', 'Your menu in Arabic and English', 'Pay only if you keep it'],
-      link: SiteLink('Start a free trial', '/contact?about=zirr-pos'),
+      summary: 'Try it in one branch before you pay anything.',
+      points: ['We install it in one branch', 'Your menu or products in Arabic and English', 'Pay only if you roll it out'],
+      link: SiteLink('Start a free pilot', '/contact?about=zirr-pos'),
     ),
     Offer(
-      name: 'Set up in your shop',
-      price: '299 JOD once',
-      summary: 'For shops, cafés and restaurants in Amman.',
-      points: ['No monthly fee', 'Installed, set up and your staff trained', '3 months of support on WhatsApp'],
+      name: 'Roll out to your branches',
+      price: 'Quoted per branch',
+      summary: 'For retail, restaurant and café groups.',
+      points: ['Installed and set up in every branch', 'Staff trained at each location', 'Support on WhatsApp, in Arabic or English'],
       link: SiteLink('Book a free demo', '/contact?about=zirr-pos'),
     ),
     Offer(
       name: 'Licence for developers',
       price: r'$199 per shop',
-      summary: 'For agencies and developers who install it for clients.',
+      summary: 'For agencies and in-house teams who install it themselves.',
       points: ['The full React and TypeScript source code', 'Install it in one client’s shop, under your brand', '60 days of email help'],
       link: SiteLink(
         'Ask on WhatsApp',
@@ -352,10 +371,10 @@ class Content {
       link: SiteLink('Buy with PayPal', 'https://www.paypal.com/ncp/payment/873ZSGENBAFQA'),
     ),
     Offer(
-      name: 'Done for you',
-      price: '250 JOD, then 20 JOD a month',
-      summary: 'For fashion sellers in Jordan and the Gulf.',
-      points: ['Your products, logo and web address', 'Online shop, stock and orders ready to use', 'Hosting, updates and support included'],
+      name: 'Run by us',
+      price: 'Quoted per company',
+      summary: 'For retail companies in Jordan and the Gulf.',
+      points: ['Your branches, products, logo and web address', 'Tills, stock, online shop and orders ready to use', 'Hosting, updates and support included'],
     ),
   ];
 
@@ -449,7 +468,9 @@ class Content {
   // ---------------------------------------------------------------- Contact
 
   static const projectTypes = [
-    'A Flutter app for my business',
+    'A new platform or app for our company',
+    'An AI agent or automation',
+    'Fixing or upgrading our current system',
     'White-label work for an agency',
     'A demo of Zirr Retail',
     'A demo of Zirr POS',

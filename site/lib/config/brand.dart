@@ -9,7 +9,7 @@ class Brand {
   /// The company's name in Arabic.
   static const nameAr = 'العرندس للتكنولوجيا';
 
-  /// The company's product line for shops, also the translation key for [productLineAr]. Zirr (زِرّ) is "button": the
+  /// The company's product line for companies, also the translation key for [productLineAr]. Zirr (زِرّ) is "button": the
   /// one on a shirt and the one on a screen.
   static const productLine = 'Zirr';
   static const productLineAr = 'زِرّ';

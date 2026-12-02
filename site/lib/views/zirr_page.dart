@@ -13,7 +13,7 @@ import '../widgets/fun.dart';
 import '../widgets/motion.dart';
 import '../widgets/site_scaffold.dart';
 
-/// Zirr, Arandas Tech's product line for shops: what the name means, the four products and why shops pick them.
+/// Zirr, Arandas Tech's business suite for companies: what the name means, the products and why companies pick them.
 class ZirrPage extends StatelessWidget {
   const ZirrPage({super.key});
 
@@ -23,8 +23,8 @@ class ZirrPage extends StatelessWidget {
     sections: [
       PageHero(
         eyebrow: 'Zirr by Arandas Tech',
-        title: 'Zirr: the software a shop runs on',
-        body: 'Zirr is our product line for retail: a till for every branch, the stock behind it, the online store, and the starter we build new apps from. Every product is made, run and supported by Arandas Tech in Amman.',
+        title: 'Zirr: ready-made systems for companies with branches',
+        body: 'Zirr is our business suite: ERP for stock, buying and the books, a point of sale in every branch, and online commerce, in Arabic and English. Start with one product and add the others as you grow. Made, run and supported by Arandas Tech in Amman.',
         actions: [
           const SiteLink('See Zirr Retail', Routes.retail),
           SiteLink('Book a free demo', Brand.whatsAppLink('Hi Arandas Tech team, I would like a demo of Zirr.'.tr)),
@@ -34,20 +34,23 @@ class ZirrPage extends StatelessWidget {
       const PageSection(
         tinted: true,
         eyebrow: 'Which Zirr fits you?',
-        title: 'Tell us what you run',
+        title: 'Tell us what your company runs',
         subtitle: 'Pick the closest. We point you to the product, and you can try it or book a demo from there.',
         child: _ShopFinder(),
       ),
       PageSection(
         eyebrow: 'The Zirr line',
-        title: 'Four products, one team behind them',
-        child: GridRow(gutter: 20, children: [for (final product in Content.zirrProducts) GridCol(md: 6, child: CaseStudyCard(product, hasPage: false))]),
+        title: 'Three products, one team behind them',
+        child: GridRow(
+          gutter: 20,
+          children: [for (final product in Content.zirrProducts) GridCol(md: 6, lg: 4, child: CaseStudyCard(product, hasPage: false))],
+        ),
       ),
-      const PageSection(eyebrow: 'Why shops pick Zirr', title: 'Made for how shops here work', child: FeatureGrid(Content.zirrReasons)),
-      const PageSection(tinted: true, eyebrow: 'Questions', title: 'What shops ask before they buy', child: FaqList(Content.zirrFaqs)),
+      const PageSection(eyebrow: 'Why companies pick Zirr', title: 'Made for how companies here work', child: FeatureGrid(Content.zirrReasons)),
+      const PageSection(tinted: true, eyebrow: 'Questions', title: 'What companies ask before they choose', child: FaqList(Content.zirrFaqs)),
       const CallToAction(
-        title: 'Want to see Zirr in your shop?',
-        body: 'We show you the till, the stock and the online store on a call, in Arabic or English, and set it up for you in Amman.',
+        title: 'Want to see Zirr in your company?',
+        body: 'We show you the system on a call, in Arabic or English, then plan the rollout across your branches with you.',
       ),
     ],
   );
