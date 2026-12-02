@@ -49,9 +49,7 @@ class ServicesPage extends StatelessWidget {
       ),
       const PageSection(eyebrow: 'Our quality bar', title: 'The standard your company gets', child: FeatureGrid(Content.qualityBar)),
       const PageSection(tinted: true, eyebrow: 'Questions', title: 'What companies ask us', child: FaqList(Content.agencyFaqs)),
-      const CallToAction(
-        body: 'Send the brief on WhatsApp. We sign an NDA first if you need one, and quote within two working days.',
-      ),
+      const CallToAction(body: 'Send the brief on WhatsApp. We sign an NDA first if you need one, and quote within two working days.'),
     ],
   );
 }
