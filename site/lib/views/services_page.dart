@@ -8,8 +8,8 @@ import '../models/content.dart';
 import '../widgets/blocks.dart';
 import '../widgets/site_scaffold.dart';
 
-/// Arandas Tech's Flutter services: apps for businesses, and a white-label team for agencies that sell apps and need
-/// people to build them.
+/// Arandas Tech's services for companies: build platforms, add AI agents, fix and upgrade existing systems, and support
+/// them after launch; plus a white-label team for agencies.
 class ServicesPage extends StatelessWidget {
   const ServicesPage({super.key});
 
@@ -18,20 +18,20 @@ class ServicesPage extends StatelessWidget {
     current: Routes.services,
     sections: [
       PageHero(
-        eyebrow: 'Flutter services',
-        title: 'Flutter apps for businesses and agencies',
-        body: 'Bring us your idea, or your client’s. We design, build, test and ship the app in Arabic and English, and hand it over with its code. For agencies, all of it under your name.',
+        eyebrow: 'Services · Build. Fix. Automate.',
+        title: 'Platforms, AI agents and system upgrades for companies',
+        body: 'We build the platform your company needs, add AI agents that take repetitive work off your team, and fix and modernize the systems you already run. Fixed scopes, weekly demos, Arabic and English.',
         actions: [
-          SiteLink('Send us a brief', Brand.whatsAppLink('Hi Arandas Tech team, I would like to talk about a Flutter project.'.tr)),
+          SiteLink('Send us a brief', Brand.whatsAppLink('Hi Arandas Tech team, I would like to talk about a project for our company.'.tr)),
           const SiteLink('See our work', Routes.work),
         ],
         aside: const _WhoWeAre(),
       ),
-      const PageSection(eyebrow: 'What we build', title: 'From one screen to a whole system', child: FeatureGrid(Content.flutterServices)),
+      const PageSection(eyebrow: 'What we do', title: 'Build it, fix it, automate it', child: FeatureGrid(Content.flutterServices)),
       const PageSection(
         tinted: true,
         eyebrow: 'For agencies and software houses',
-        title: 'A white-label Flutter team, under your name',
+        title: 'A white-label team, under your name',
         subtitle: 'You win the client and own the relationship. We build the app and hand it over as yours.',
         child: FeatureGrid(Content.agencyBenefits),
       ),
@@ -44,15 +44,12 @@ class ServicesPage extends StatelessWidget {
       const PageSection(
         tinted: true,
         eyebrow: 'How it works',
-        title: 'From brief to handover',
-        child: FeatureGrid(Content.agencySteps, columns: 4, numbered: true),
+        title: 'Six steps, working software every week',
+        child: FeatureGrid(Content.agencySteps, numbered: true),
       ),
-      const PageSection(eyebrow: 'Our quality bar', title: 'The standard your client gets', child: FeatureGrid(Content.qualityBar)),
-      const PageSection(tinted: true, eyebrow: 'Questions', title: 'What clients and agencies ask us', child: FaqList(Content.agencyFaqs)),
-      const CallToAction(
-        title: 'Have an app to build?',
-        body: 'Send the brief on WhatsApp. We sign an NDA first if you need one, and quote within two working days.',
-      ),
+      const PageSection(eyebrow: 'Our quality bar', title: 'The standard your company gets', child: FeatureGrid(Content.qualityBar)),
+      const PageSection(tinted: true, eyebrow: 'Questions', title: 'What companies ask us', child: FaqList(Content.agencyFaqs)),
+      const CallToAction(body: 'Send the brief on WhatsApp. We sign an NDA first if you need one, and quote within two working days.'),
     ],
   );
 }

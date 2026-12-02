@@ -18,7 +18,7 @@ class BoutiquePage extends StatelessWidget {
     current: Routes.boutique,
     sections: [
       const PageHero(
-        eyebrow: 'Zirr Boutique · for fashion brands online',
+        eyebrow: 'Zirr Boutique · commerce for fashion brands',
         title: 'An online store that dresses as well as your brand',
         body: 'Zirr Boutique is a fashion storefront with its own back office: colour and size variants with their own stock, promotion codes with rules, and card checkout. Buy the source code and launch it under your name.',
         actions: Content.boutiqueLinks,

@@ -427,8 +427,8 @@ class _OfferCard extends StatelessWidget {
 /// A coloured band asking the visitor to get in touch.
 class CallToAction extends StatelessWidget {
   const CallToAction({
-    this.title = 'Have a project in mind?',
-    this.body = 'Tell us what you are building. We answer on WhatsApp within one working day.',
+    this.title = 'Have a system to build, fix or automate?',
+    this.body = 'Tell us what your company needs. We answer on WhatsApp within one working day.',
     super.key,
   });
 

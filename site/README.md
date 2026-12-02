@@ -1,7 +1,7 @@
 # Arandas Tech website
 
-The company's own site, in Arabic and English: Arandas Tech's Flutter services for businesses and agencies, the Zirr
-product line (Zirr Retail, Zirr POS, Zirr Boutique, Zirr Starter), case studies and a contact page. A Flutter web app
+The company's own site, in Arabic and English: Arandas Tech's services for companies (build, fix, automate), the Zirr
+business suite (Zirr Retail, Zirr POS, Zirr Boutique), case studies and a contact page. A Flutter web app
 built from Zirr Starter's structure and rules. It needs no backend and
 no keys. Live at https://arandas.tech.
 
@@ -9,19 +9,19 @@ no keys. Live at https://arandas.tech.
 | --- | --- |
 | ![Home](docs/screenshots/en-home.jpg) | ![Home, in Arabic](docs/screenshots/ar-home.jpg) |
 
-| Zirr | Flutter services |
+| Zirr | Services |
 | --- | --- |
-| ![The Zirr line](docs/screenshots/en-zirr.jpg) | ![Flutter services](docs/screenshots/en-services.jpg) |
+| ![The Zirr line](docs/screenshots/en-zirr.jpg) | ![Services](docs/screenshots/en-services.jpg) |
 
 ## Pages
 
 | Address | Page |
 | --- | --- |
 | `/` | Home: what we do, the Zirr line, quality bar, recent case studies |
-| `/services` | Flutter services: what we build, the white-label team for agencies, ways to work, process, FAQ (`/agencies` still opens it) |
-| `/zirr` | The Zirr line: what the name means, a "which Zirr fits you?" finder, the four products, why shops pick it |
-| `/zirr/retail` | Zirr Retail: features, what is in the box, licences with PayPal links (`/products/retail` still opens it) |
-| `/zirr/pos` | Zirr POS: features, what we set up in the shop, the free trial, the 299 JOD setup and the developer licence |
+| `/services` | Services for companies: platforms, AI agents, system rescue, modernization and support; the white-label team for agencies, ways to work, the six-step process, FAQ (`/agencies` still opens it) |
+| `/zirr` | The Zirr line: what the name means, a "which Zirr fits you?" finder, the three products (ERP, point of sale, commerce), why companies pick it, what is coming next |
+| `/zirr/retail` | Zirr Retail: features, what is in the box, "run by us" quoted per company, and licences with PayPal links (`/products/retail` still opens it) |
+| `/zirr/pos` | Zirr POS: features, what we set up in each branch, the free 14-day pilot, the branch rollout (quoted per branch) and the developer licence |
 | `/zirr/boutique` | Zirr Boutique: features, what is in the box, the Regular and Extended licences (priced on request) |
 | `/work`, `/work/<slug>` | Case studies: `retail`, `vanguard` (Zirr Boutique), `starter`; then the Zirr line |
 | `/contact` | A form that opens WhatsApp with the visitor's message written, and the other links. `/contact?about=zirr-pos` (or `zirr-retail`, `zirr-boutique`) opens it on that product's demo |
@@ -32,7 +32,7 @@ switches. Any other address shows the not-found page.
 
 ## Brand
 
-Arandas Tech (العرندس للتكنولوجيا) is the company; Zirr (زِرّ, "button") is its product line for shops. The company's
+Arandas Tech (العرندس للتكنولوجيا) is the company; Zirr (زِرّ, "button") is its business suite for companies. The company's
 palette is deep teal #0E5E6F, saffron #E8A33D (always with dark text), ink #121417 and warm sand #F5F1EA, set in
 `lib/config/brand.dart`, with the Rubik font. The logo is a wordmark: the name in bold ink with one saffron pixel over
 the "a" of "das", drawn in `lib/widgets/site_scaffold.dart` (`_Wordmark`); the lockups are in `../assets/brand/`
