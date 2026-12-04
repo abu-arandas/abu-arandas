@@ -24,7 +24,7 @@ class ZirrPage extends StatelessWidget {
       PageHero(
         eyebrow: 'Zirr by Arandas Tech',
         title: 'Zirr: ready-made systems for companies with branches',
-        body: 'Zirr is our business suite: ERP for stock, buying and the books, a point of sale in every branch, and online commerce, in Arabic and English. Start with one product and add the others as you grow. Made, run and supported by Arandas Tech in Amman.',
+        body: 'Zirr is our business suite: ERP for stock, buying and the books, a point of sale in every branch, online commerce and e-invoicing through JoFotara, in Arabic and English. Start with one product and add the others as you grow. Made, run and supported by Arandas Tech in Amman.',
         actions: [
           const SiteLink('See Zirr Retail', Routes.retail),
           SiteLink('Book a free demo', Brand.whatsAppLink('Hi Arandas Tech team, I would like a demo of Zirr.'.tr)),
@@ -40,10 +40,10 @@ class ZirrPage extends StatelessWidget {
       ),
       PageSection(
         eyebrow: 'The Zirr line',
-        title: 'Three products, one team behind them',
+        title: 'Four products, one team behind them',
         child: GridRow(
           gutter: 20,
-          children: [for (final product in Content.zirrProducts) GridCol(md: 6, lg: 4, child: CaseStudyCard(product, hasPage: false))],
+          children: [for (final product in Content.zirrProducts) GridCol(md: 6, lg: 3, child: CaseStudyCard(product, hasPage: false))],
         ),
       ),
       const PageSection(eyebrow: 'Why companies pick Zirr', title: 'Made for how companies here work', child: FeatureGrid(Content.zirrReasons)),

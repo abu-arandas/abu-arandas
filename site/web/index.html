@@ -70,6 +70,17 @@
         { "@type": "Offer", "name": "Regular licence", "price": "49", "priceCurrency": "USD" },
         { "@type": "Offer", "name": "Extended licence", "price": "149", "priceCurrency": "USD" }
       ]
+    },
+    {
+      "@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Zirr Invoice", "alternateName": "زِرّ للفوترة",
+      "url": "https://arandas.tech/zirr/invoice", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Android, iOS",
+      "description": "E-invoicing for companies in Jordan: sales tax invoices and credit invoices sent to JoFotara, with the QR code it returns, in Arabic and English.",
+      "publisher": { "@type": "Organization", "name": "Arandas Tech", "url": "https://arandas.tech" },
+      "offers": [
+        { "@type": "Offer", "name": "Essentials", "price": "39", "priceCurrency": "JOD", "description": "Per company, per month" },
+        { "@type": "Offer", "name": "Business", "price": "89", "priceCurrency": "JOD", "description": "Per company, per month" },
+        { "@type": "Offer", "name": "Enterprise", "price": "179", "priceCurrency": "JOD", "description": "Per company, per month" }
+      ]
     }
   ]
   </script>
@@ -104,12 +115,13 @@
   <!-- For search engines and visitors without JavaScript. -->
   <noscript>
     <h1>Arandas Tech</h1>
-    <p>A software company in Amman, Jordan. Build. Fix. Automate. Custom platforms, AI agents and system upgrades for companies, and Zirr, our ERP, point of sale and commerce suite: Zirr Retail, Zirr POS and Zirr Boutique. Arabic and English.</p>
+    <p>A software company in Amman, Jordan. Build. Fix. Automate. Custom platforms, AI agents and system upgrades for companies, and Zirr, our ERP, point of sale and commerce suite: Zirr Retail, Zirr POS, Zirr Boutique and Zirr Invoice. Arabic and English.</p>
     <ul>
       <li><a href="/services">Services</a>: custom platforms, AI agents, system rescue and modernization, support</li>
       <li><a href="/zirr/retail">Zirr Retail</a>: ERP for retail companies: branches, stock, buying, the books and an online shop</li>
       <li><a href="/zirr/pos">Zirr POS</a>: point of sale for retail and food groups that keeps selling offline</li>
       <li><a href="/zirr/boutique">Zirr Boutique</a>: online commerce for fashion brands</li>
+      <li><a href="/zirr/invoice">Zirr Invoice</a>: e-invoicing for companies in Jordan, sent to JoFotara (زِرّ للفوترة)</li>
     </ul>
     <p><a href="https://wa.me/962791568798">WhatsApp</a></p>
   </noscript>
@@ -127,7 +139,9 @@
       clearInterval(window.bootLines);
     });
     (function () {
-      var arabic = /^ar/i.test(navigator.language || '');
+      // ?lang=ar or ?lang=en picks the language, as lib/main.dart does; otherwise the browser's.
+      var asked = new URLSearchParams(location.search).get('lang');
+      var arabic = asked ? asked === 'ar' : /^ar/i.test(navigator.language || '');
       var lines = arabic
         ? ['لحظة، نشغّل المحرّكات…', 'نرتّب الصفحات…', 'نسخّن القهوة…']
         : ['Compiling the welcome…', 'Lining up the pages…', 'Warming up the coffee…'];

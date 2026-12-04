@@ -1,4 +1,4 @@
-import 'dart:ui' show PlatformDispatcher;
+import 'dart:ui' show Locale, PlatformDispatcher;
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter_web_plugins/url_strategy.dart';
@@ -8,14 +8,18 @@ import 'app.dart';
 import 'controllers/site_controller.dart';
 
 /// Starts the site with real addresses (`/agencies`, not `/#/agencies`), in the visitor's language when it is one
-/// the site speaks. Pages, text and links live in lib/config and lib/l10n, not here.
+/// the site speaks. `?lang=ar` or `?lang=en` on any address picks the language, for links shared in one of them.
+/// Pages, text and links live in lib/config and lib/l10n, not here.
 void main() {
   usePathUrlStrategy();
   runApp(
     SiteApp(
       controller: SiteController(
         launcher: (uri) => launchUrl(uri, webOnlyWindowName: '_blank'),
-        preferred: PlatformDispatcher.instance.locale,
+        preferred: switch (Uri.base.queryParameters['lang']) {
+          final String lang => Locale(lang),
+          null => PlatformDispatcher.instance.locale,
+        },
       ),
     ),
   );

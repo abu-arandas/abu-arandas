@@ -257,8 +257,6 @@ const ar = <String, String>{
   'Arabic first, English too': 'العربية أولاً، والإنجليزية أيضاً',
   'Every screen, receipt and email in both languages, right to left where it should be.': 'كل شاشة وإيصال وبريد باللغتين، ومن اليمين إلى اليسار حيث يجب.',
   'Ready for Jordan': 'جاهز للأردن',
-  'Jordanian dinars and the personal data protection law in every product, and JoFotara e-invoices in Zirr Retail.':
-      'الدينار الأردني وقانون حماية البيانات الشخصية في كل منتج، وفواتير جو فوترة في زِرّ للتجزئة.',
   'Keeps selling offline': 'يبيع حتى دون إنترنت',
   'People you can call': 'فريق تستطيع الاتصال به',
   'Made in Amman by Arandas Tech. Ask on WhatsApp and a developer answers.': 'صُنع في عمّان على يد عرندس للتكنولوجيا. اسأل على واتساب ويجيبك مطوّر.',
@@ -434,8 +432,6 @@ const ar = <String, String>{
   'Yes. Every Zirr product works in Arabic and English, right to left where it should be, and Zirr POS prints Arabic receipts.':
       'نعم. كل منتجات زِرّ تعمل بالعربي والإنجليزي، من اليمين إلى اليسار حيث يلزم، وزِرّ كاشير يطبع إيصالات بالعربي.',
   'Does it send e-invoices to JoFotara?': 'هل يرسل الفواتير إلى جو فوترة؟',
-  'Zirr Retail sends every sale to Jordan’s national e-invoicing system, with its QR code on the receipt. For Zirr POS or Zirr Boutique, ask us about adding it.':
-      'زِرّ للتجزئة يرسل كل عملية بيع إلى نظام الفوترة الوطني في الأردن، مع رمز QR على الإيصال. لزِرّ كاشير أو زِرّ بوتيك، اسألنا عن إضافتها.',
   'We do, from Amman. Message us on WhatsApp and a developer answers, in Arabic or English.':
       'نحن، من عمّان. راسلنا على واتساب ويردّ عليك مطوّر، بالعربي أو الإنجليزي.',
   // Company pitch (Build. Fix. Automate.), 2026-12
@@ -479,9 +475,7 @@ const ar = <String, String>{
   'What companies ask us': 'ما تسألنا عنه الشركات',
   'Have a system to build, fix or automate?': 'عندك نظام تريد بناءه أو إصلاحه أو أتمتته؟',
   'Zirr: ready-made systems for companies with branches': 'زِرّ: أنظمة جاهزة للشركات متعددة الفروع',
-  'Zirr is our business suite: ERP for stock, buying and the books, a point of sale in every branch, and online commerce, in Arabic and English. Start with one product and add the others as you grow. Made, run and supported by Arandas Tech in Amman.': 'زِرّ منظومتنا لإدارة الأعمال: نظام ERP للمخزون والمشتريات والحسابات، ونقطة بيع في كل فرع، وتجارة إلكترونية، بالعربية والإنجليزية. ابدأ بمنتج واحد وأضف البقية مع نموّك. تصنعه وتشغّله وتدعمه عرندس للتكنولوجيا في عمّان.',
   'Tell us what your company runs': 'أخبرنا بما تديره شركتك',
-  'Three products, one team behind them': 'ثلاثة منتجات، وفريق واحد خلفها',
   'Why companies pick Zirr': 'لماذا تختار الشركات زِرّ',
   'Made for how companies here work': 'مصمّم لطريقة عمل الشركات هنا',
   'What companies ask before they choose': 'ما تسأله الشركات قبل أن تختار',
@@ -595,8 +589,6 @@ const ar = <String, String>{
   'Can we try it before we pay?': 'هل نستطيع تجربته قبل الدفع؟',
   'Yes. Zirr POS has a free 14-day pilot in one of your branches, and you can open Zirr POS, the Zirr Retail shop and the Zirr Boutique store online right now, with nothing to install.': 'نعم. زِرّ كاشير له تجربة مجانية لمدة 14 يوماً في أحد فروعك، ويمكنك فتح زِرّ كاشير ومتجر زِرّ للتجزئة ومتجر زِرّ بوتيك على الإنترنت الآن، دون تثبيت أي شيء.',
   'What is coming next?': 'ما القادم؟',
-  'Zirr Invoice, for e-invoicing through JoFotara, is in development. Zirr HR and Zirr CRM follow it.':
-      'زِرّ فواتير، للفوترة الإلكترونية عبر نظام جو فوترة، قيد التطوير. ويليه زِرّ للموارد البشرية وزِرّ لإدارة العملاء.',
   'When we run Zirr for you, your data is yours and you can take it with you. A licence gives your developers the full source code for the company it covers; the product itself stays ours, so we can keep improving it.': 'حين نشغّل زِرّ لك، بياناتك ملكك وتستطيع أخذها معك. ويمنح الترخيص مطوّريك الكود المصدري كاملاً للشركة التي يغطيها، ويبقى المنتج نفسه ملكنا لنواصل تطويره.',
   'Who helps us after we start?': 'من يساعدنا بعد أن نبدأ؟',
   'Installed on each branch’s Windows PC, or opened in any browser': 'مثبّت على جهاز ويندوز في كل فرع، أو يُفتح من أي متصفح',
@@ -624,4 +616,111 @@ const ar = <String, String>{
   'Fixing or upgrading our current system': 'إصلاح نظامنا الحالي أو تطويره',
   'Services': 'خدماتنا',
   'Tell us what your company needs. We answer on WhatsApp within one working day.': 'أخبرنا بما تحتاجه شركتك. نردّ على واتساب خلال يوم عمل واحد.',
+  // Zirr Invoice
+  'Zirr Invoice': 'زِرّ للفوترة',
+  'See Zirr Invoice': 'تعرّف على زِرّ للفوترة',
+  'E-invoicing': 'الفوترة الإلكترونية',
+  'E-invoicing for companies in Jordan: sales tax invoices and credit invoices sent to JoFotara, with the QR code it returns, in Arabic and English.':
+      'الفوترة الإلكترونية لشركات الأردن: فواتير ضريبة المبيعات والإشعارات الدائنة تُرسل إلى جو فوترة، مع رمز QR الذي يعيده، بالعربية والإنجليزية.',
+  'Any company that issues tax invoices': 'أي شركة تُصدر فواتير ضريبية',
+  'Sales tax invoices and credit invoices sent to JoFotara, checked first, with the QR code kept on each one.':
+      'فواتير ضريبة المبيعات والإشعارات الدائنة تُفحص أولاً ثم تُرسل إلى جو فوترة، ويُحفظ رمز QR على كل واحدة.',
+  'A demo of Zirr Invoice': 'عرض لزِرّ للفوترة',
+  'Jordanian dinars and the personal data protection law in every product, and JoFotara e-invoices in Zirr Invoice and Zirr Retail.':
+      'الدينار الأردني وقانون حماية البيانات الشخصية في كل منتج، وفواتير جو فوترة في زِرّ للفوترة وزِرّ للتجزئة.',
+  'Yes. Zirr Invoice sends a company’s tax invoices to Jordan’s national e-invoicing system, and Zirr Retail sends every sale, with its QR code on the receipt. For Zirr POS or Zirr Boutique, ask us about adding it.': 'نعم. زِرّ للفوترة يرسل فواتير الشركة الضريبية إلى نظام الفوترة الوطني في الأردن، وزِرّ للتجزئة يرسل كل عملية بيع، مع رمز QR على الإيصال. لزِرّ كاشير أو زِرّ بوتيك، اسألنا عن إضافتها.',
+  'Zirr HR, for staff, leave and payroll, then Zirr CRM for sales teams.':
+      'زِرّ للموارد البشرية للموظفين والإجازات والرواتب، ثم زِرّ لإدارة العملاء لفرق المبيعات.',
+  'Zirr is our business suite: ERP for stock, buying and the books, a point of sale in every branch, online commerce and e-invoicing through JoFotara, in Arabic and English. Start with one product and add the others as you grow. Made, run and supported by Arandas Tech in Amman.': 'زِرّ منظومتنا لإدارة الأعمال: نظام ERP للمخزون والمشتريات والحسابات، ونقطة بيع في كل فرع، وتجارة إلكترونية، وفوترة إلكترونية عبر جو فوترة، بالعربية والإنجليزية. ابدأ بمنتج واحد وأضف البقية مع نموّك. تصنعه وتشغّله وتدعمه عرندس للتكنولوجيا في عمّان.',
+  'Four products, one team behind them': 'أربعة منتجات، وفريق واحد خلفها',
+  'Zirr Invoice · e-invoicing for companies in Jordan': 'زِرّ للفوترة · الفوترة الإلكترونية لشركات الأردن',
+  'Your invoices to JoFotara, at the press of a button': 'فواتيرك إلى جو فوترة، بكبسة زِرّ',
+  'Zirr Invoice writes your sales tax invoices and credit invoices, checks them, sends each one to JoFotara and keeps the QR code it returns. In Arabic and English, on any screen, with Zirr Agent to answer your questions.': 'زِرّ للفوترة يُنشئ فواتير ضريبة المبيعات والإشعارات الدائنة، ويفحصها، ويرسل كل واحدة إلى جو فوترة، ويحفظ رمز QR الذي يعيده. بالعربية والإنجليزية، على أي شاشة، ومعه مساعد زِرّ ليجيب عن أسئلتك.',
+  'sales tax worked out on every line, to the fils': 'ضريبة مبيعات تُحسب على كل بند، حتى الفلس',
+  'the invoice file JoFotara reads, built and sent for you': 'ملف الفاتورة الذي يقرؤه جو فوترة، نبنيه ونرسله عنك',
+  'languages on every screen, Arabic and English': 'لغتان على كل شاشة، العربية والإنجليزية',
+  'Jordanian dinars a month for the first plan': 'ديناراً أردنياً في الشهر لأول باقة',
+  'From your first invoice to JoFotara in four steps': 'من أول فاتورة إلى جو فوترة في أربع خطوات',
+  'Link JoFotara once': 'اربط جو فوترة مرة واحدة',
+  'Paste the Client ID and Secret Key from your JoFotara portal. We do it with you on a call.':
+      'الصق رمز العميل (Client ID) والمفتاح السري من بوابة جو فوترة. ونفعل ذلك معك في مكالمة.',
+  'Write the invoice': 'اكتب الفاتورة',
+  'Pick the customer and the items. Discounts, exempt and zero-rated lines and the 16% sales tax add up to the fils.':
+      'اختر العميل والأصناف. الخصومات والبنود المعفاة والخاضعة للنسبة الصفرية وضريبة المبيعات 16% تُحسب كلها حتى الفلس.',
+  'Send it to JoFotara': 'أرسلها إلى جو فوترة',
+  'Zirr Invoice checks every rule it can first, then sends it and keeps the answer and the QR code.':
+      'يفحص زِرّ للفوترة كل قاعدة يستطيع فحصها أولاً، ثم يرسلها ويحفظ الرد ورمز QR.',
+  'Fix what comes back': 'عالج ما يعود',
+  'A rejected invoice shows JoFotara’s reason. A cleared one is corrected with a credit invoice.':
+      'الفاتورة المرفوضة تعرض سبب جو فوترة. والمقبولة تُصحَّح بإشعار دائن.',
+  'The demo': 'العرض',
+  'See it in one minute': 'شاهده في دقيقة',
+  'A new invoice, sent to JoFotara and cleared, then Zirr Agent at work. Recorded in the app on made-up data.':
+      'فاتورة جديدة تُرسل إلى جو فوترة وتُقبل، ثم مساعد زِرّ أثناء عمله. مسجّل من التطبيق على بيانات تجريبية.',
+  'Zirr Invoice demo: a new invoice sent to JoFotara, then Zirr Agent': 'عرض زِرّ للفوترة: فاتورة جديدة تُرسل إلى جو فوترة، ثم مساعد زِرّ',
+  'Everything finance needs to stay right with JoFotara': 'كل ما يحتاجه قسم المالية ليبقى سليماً مع جو فوترة',
+  'Sales tax invoices': 'فواتير ضريبة المبيعات',
+  'Cash or on credit, numbered in order, with the buyer’s tax number, national ID or personal number.':
+      'نقداً أو بالذمم، مرقّمة بالتسلسل، مع الرقم الضريبي للمشتري أو رقمه الوطني أو الشخصي.',
+  'Checked before it goes': 'تُفحص قبل أن تُرسل',
+  'A missing customer, a discount bigger than its line or a credit above the original is caught before anything reaches JoFotara.':
+      'عميل ناقص، أو خصم أكبر من بنده، أو إشعار دائن يتجاوز الفاتورة الأصلية، كلها تُكتشف قبل أن يصل شيء إلى جو فوترة.',
+  'Credit invoices': 'الإشعارات الدائنة',
+  'Correct a cleared invoice. The database refuses a credit larger than the original.':
+      'صحّح فاتورة مقبولة. وقاعدة البيانات ترفض إشعاراً دائناً أكبر من الأصل.',
+  'A dashboard for finance': 'لوحة لقسم المالية',
+  'Cleared sales and sales tax this month, invoices waiting to go, and rejections to fix.':
+      'المبيعات المقبولة وضريبتها هذا الشهر، والفواتير بانتظار الإرسال، والمرفوضة التي تحتاج تصحيحاً.',
+  'Zirr Agent built in': 'مساعد زِرّ مدمج',
+  'Ask why an invoice was rejected or what you owe in sales tax, or have it draft an invoice from one sentence.':
+      'اسأله لماذا رُفضت فاتورة أو كم عليك من ضريبة المبيعات، أو اطلب منه مسودة فاتورة بجملة واحدة.',
+  'Every screen in both languages, right to left in Arabic, on phones, tablets, laptops and the web.':
+      'كل شاشة باللغتين، من اليمين إلى اليسار بالعربية، على الهواتف والأجهزة اللوحية والحواسيب والويب.',
+  'Zirr Agent': 'مساعد زِرّ',
+  'Ask about your invoices in plain words': 'اسأل عن فواتيرك بكلام بسيط',
+  'Zirr Agent reads your company’s invoices, and only yours. Ask it in Arabic or English:':
+      'يقرأ مساعد زِرّ فواتير شركتك، وفواتيرها وحدها. اسأله بالعربية أو الإنجليزية:',
+  'Why was the last invoice rejected?': 'لماذا رُفضت آخر فاتورة؟',
+  'How much sales tax did we invoice this month?': 'كم ضريبة مبيعات فوترنا هذا الشهر؟',
+  'Draft an invoice for three consulting hours': 'جهّز فاتورة لثلاث ساعات استشارة',
+  'Zirr Agent explaining a rejected invoice and drafting a new one': 'مساعد زِرّ يشرح فاتورة مرفوضة ويجهّز فاتورة جديدة',
+  'Prices': 'الأسعار',
+  'One price a month, per company': 'سعر شهري واحد لكل شركة',
+  'In Jordanian dinars. No setup fee, and you can stop at the end of any month.': 'بالدينار الأردني. بلا رسوم تأسيس، ويمكنك التوقف في نهاية أي شهر.',
+  'Essentials': 'الأساسية',
+  '39 JOD a month': '39 ديناراً في الشهر',
+  'For a company that issues up to 300 invoices a month.': 'لشركة تُصدر حتى 300 فاتورة في الشهر.',
+  'Invoices and credit invoices sent to JoFotara': 'فواتير وإشعارات دائنة تُرسل إلى جو فوترة',
+  'Zirr Agent in Arabic and English': 'مساعد زِرّ بالعربية والإنجليزية',
+  'Help on WhatsApp in working hours': 'مساعدة على واتساب في أوقات الدوام',
+  'Business': 'الأعمال',
+  '89 JOD a month': '89 ديناراً في الشهر',
+  'For a company that issues up to 1,500 invoices a month.': 'لشركة تُصدر حتى 1,500 فاتورة في الشهر.',
+  'Everything in Essentials': 'كل ما في الأساسية',
+  'We link JoFotara and bring in your customers and items': 'نربط جو فوترة وننقل عملاءك وأصنافك',
+  'Faster answers on WhatsApp': 'ردود أسرع على واتساب',
+  'Enterprise': 'المؤسسات',
+  '179 JOD a month': '179 ديناراً في الشهر',
+  'For a company with no ceiling on its invoices.': 'لشركة بلا سقف لعدد فواتيرها.',
+  'Everything in Business': 'كل ما في الأعمال',
+  'A training session for your accounts team': 'جلسة تدريب لفريق الحسابات',
+  'Answers the same working day': 'ردود في يوم العمل نفسه',
+  'What finance teams ask us': 'ما تسألنا عنه فرق المالية',
+  'Do we have to send our invoices through JoFotara?': 'هل يجب أن نرسل فواتيرنا عبر جو فوترة؟',
+  'Yes. Jordan’s Income and Sales Tax Department requires invoices to go through JoFotara, its national e-invoicing system, and since April 2025 that covers sales to companies, to consumers and to the government.': 'نعم. تُلزم دائرة ضريبة الدخل والمبيعات بإرسال الفواتير عبر جو فوترة، نظام الفوترة الوطني، ومنذ نيسان 2025 يشمل ذلك البيع للشركات والمستهلكين والجهات الحكومية.',
+  'JoFotara has no test system, so every invoice sent is real. Book a demo and we show you Zirr Invoice on your own kind of invoices first, then link your JoFotara account with you.':
+      'لا يوفّر جو فوترة نظاماً للتجربة، فكل فاتورة تُرسل حقيقية. احجز عرضاً ونريك زِرّ للفوترة على فواتير تشبه فواتيرك أولاً، ثم نربط حسابك في جو فوترة معك.',
+  'What happens when JoFotara rejects an invoice?': 'ماذا يحدث إن رفض جو فوترة فاتورة؟',
+  'The invoice shows JoFotara’s reason, and Zirr Agent explains it in plain words. Fix it and send it again.':
+      'تعرض الفاتورة سبب الرفض، ويشرحه مساعد زِرّ بكلام بسيط. صحّحها وأرسلها من جديد.',
+  'We already use Zirr Retail or Zirr POS. Do we start again?': 'نستخدم زِرّ للتجزئة أو زِرّ كاشير. هل نبدأ من جديد؟',
+  'No. Every Zirr product shares one login and one company account, so Zirr Invoice is added to the company you already run, with the same people.':
+      'لا. كل منتجات زِرّ تشترك في تسجيل دخول واحد وحساب شركة واحد، فيُضاف زِرّ للفوترة إلى شركتك نفسها، بالأشخاص أنفسهم.',
+  'Where is our data kept?': 'أين تُحفظ بياناتنا؟',
+  'On Supabase in Frankfurt, Germany, behind row-level security, so each company sees only its own invoices. Your JoFotara keys are stored on the server, never in the browser.': 'على Supabase في فرانكفورت بألمانيا، خلف حماية على مستوى كل سجل، فلا ترى كل شركة إلا فواتيرها. ومفاتيح جو فوترة تُحفظ على الخادم، ولا تصل إلى المتصفح أبداً.',
+  'Is there a setup fee or a contract?': 'هل هناك رسوم تأسيس أو عقد؟',
+  'No setup fee. You pay month by month and can stop at the end of any month.': 'لا رسوم تأسيس. تدفع شهراً بشهر ويمكنك التوقف في نهاية أي شهر.',
+  'Want to see it on your own invoices?': 'تريد أن تراه على فواتيرك؟',
+  'We show you Zirr Invoice on a call, in Arabic or English, then link your JoFotara account with you.':
+      'نريك زِرّ للفوترة في مكالمة، بالعربية أو الإنجليزية، ثم نربط حسابك في جو فوترة معك.',
 };
