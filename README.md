@@ -15,7 +15,7 @@ Custom platforms, AI agents and system upgrades for companies · Zirr, our ERP, 
 
 </div>
 
-I'm **Ehab Arandas**, founder of **Arandas Tech** (العرندس للتكنولوجيا), a software company in Amman, Jordan. I have built apps for clients since 2021. Arandas Tech works with companies and multi-branch businesses:
+I'm **Ehab Arandas**, founder of **Arandas Tech** (عرندس للتكنولوجيا), a software company in Amman, Jordan. I have built apps for clients since 2021. Arandas Tech works with companies and multi-branch businesses:
 
 - **Build:** custom platforms (customer apps, staff apps, client portals and internal systems) for Android, iOS, web and desktop from one Flutter codebase, plus React dashboards.
 - **Fix:** audits, rescues and upgrades of systems that are slow, broken or outdated, and moves from legacy systems to a modern stack.
@@ -98,7 +98,7 @@ The Flutter and Supabase template every Arandas Tech system starts from: one fol
 
 <div dir="rtl">
 
-**العرندس للتكنولوجيا (Arandas Tech)** شركة برمجيات في عمّان. **نبني. نُصلح. نُؤتمت.**
+**عرندس للتكنولوجيا (Arandas Tech)** شركة برمجيات في عمّان. **نبني. نُصلح. نُؤتمت.**
 
 نعمل مع الشركات والمجموعات متعددة الفروع: نبني المنصات والتطبيقات المخصّصة لأندرويد وiOS والويب وسطح المكتب، ونُصلح الأنظمة الحالية ونطوّرها، ونضيف وكلاء ذكاء اصطناعي يرفعون العمل المتكرر عن فريقك، ونقدّم خطط دعم شهرية بعد الإطلاق.
 

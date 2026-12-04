@@ -509,7 +509,7 @@ class Content {
       summary: 'The rules for using this site, buying a Zirr licence and working with us on a project.',
       parts: [
         LegalPart('Who we are', [
-          'Arandas Tech (العرندس للتكنولوجيا) is a software business in Amman, Jordan, owned and run by Ehab Arandas. You can reach us on WhatsApp or through the other links at the foot of every page.',
+          'Arandas Tech (عرندس للتكنولوجيا) is a software business in Amman, Jordan, owned and run by Ehab Arandas. You can reach us on WhatsApp or through the other links at the foot of every page.',
         ]),
         LegalPart('What these terms cover', [
           'These terms apply to this website, to the Zirr licences we sell and to the work we do for clients. When we sign a written quote or contract with you, it comes first wherever it differs from these terms.',

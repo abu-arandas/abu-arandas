@@ -232,10 +232,10 @@ const ar = <String, String>{
 
   // Arandas Tech and its Zirr line
   Brand.productLine: Brand.productLineAr,
-  'Hi Arandas Tech team, I found you on your website.': 'مرحباً فريق العرندس للتكنولوجيا، وصلت إليكم من موقعكم.',
-  'Hi Arandas Tech team, I would like to know more about: @name': 'مرحباً فريق العرندس للتكنولوجيا، أودّ معرفة المزيد عن: @name',
-  'Hi Arandas Tech team, I am @name.': 'مرحباً فريق العرندس للتكنولوجيا، أنا @name.',
-  'Hi Arandas Tech team, I would like a demo of Zirr.': 'مرحباً فريق العرندس للتكنولوجيا، أودّ عرضاً تجريبياً لزِرّ.',
+  'Hi Arandas Tech team, I found you on your website.': 'مرحباً فريق عرندس للتكنولوجيا، وصلت إليكم من موقعكم.',
+  'Hi Arandas Tech team, I would like to know more about: @name': 'مرحباً فريق عرندس للتكنولوجيا، أودّ معرفة المزيد عن: @name',
+  'Hi Arandas Tech team, I am @name.': 'مرحباً فريق عرندس للتكنولوجيا، أنا @name.',
+  'Hi Arandas Tech team, I would like a demo of Zirr.': 'مرحباً فريق عرندس للتكنولوجيا، أودّ عرضاً تجريبياً لزِرّ.',
   'Five presses! Zirr’s buttons say thank you.': 'خمس ضغطات! أزرار زِرّ تشكرك.',
   'Meet Zirr': 'تعرّف على زِرّ',
 
@@ -246,7 +246,7 @@ const ar = <String, String>{
   'A Zirr product': 'منتج من زِرّ',
 
   // The Zirr line
-  'Zirr by Arandas Tech': 'زِرّ من العرندس للتكنولوجيا',
+  'Zirr by Arandas Tech': 'زِرّ من عرندس للتكنولوجيا',
   'Book a free demo': 'احجز عرضاً مجانياً',
   'The Zirr line': 'مجموعة زِرّ',
   'Press the Zirr button': 'اضغط الزِّرّ',
@@ -261,11 +261,11 @@ const ar = <String, String>{
       'الدينار الأردني وقانون حماية البيانات الشخصية في كل منتج، وفواتير جو فوترة في زِرّ للتجزئة.',
   'Keeps selling offline': 'يبيع حتى دون إنترنت',
   'People you can call': 'فريق تستطيع الاتصال به',
-  'Made in Amman by Arandas Tech. Ask on WhatsApp and a developer answers.': 'صُنع في عمّان على يد العرندس للتكنولوجيا. اسأل على واتساب ويجيبك مطوّر.',
+  'Made in Amman by Arandas Tech. Ask on WhatsApp and a developer answers.': 'صُنع في عمّان على يد عرندس للتكنولوجيا. اسأل على واتساب ويجيبك مطوّر.',
   'Your data stays yours': 'بياناتك تبقى لك',
   'Row-level security on every table, with SQL tests that fail when a rule leaks.':
       'أمان على مستوى الصفوف في كل جدول، مع اختبارات SQL تفشل إذا سرّبت قاعدة أي بيانات.',
-  'The starter every Arandas Tech app begins from': 'القالب الذي يبدأ منه كل تطبيق من العرندس للتكنولوجيا',
+  'The starter every Arandas Tech app begins from': 'القالب الذي يبدأ منه كل تطبيق من عرندس للتكنولوجيا',
 
   // Policies
   'Policies': 'السياسات',
@@ -275,7 +275,7 @@ const ar = <String, String>{
   'The rules for using this site, buying a Zirr licence and working with us on a project.':
       'قواعد استخدام هذا الموقع، وشراء ترخيص زِرّ، والعمل معنا على مشروع.',
   'Who we are': 'من نحن',
-  'Arandas Tech (العرندس للتكنولوجيا) is a software business in Amman, Jordan, owned and run by Ehab Arandas. You can reach us on WhatsApp or through the other links at the foot of every page.': 'العرندس للتكنولوجيا (Arandas Tech) عمل برمجيات في عمّان، الأردن، يملكه ويديره إيهاب العرندس. يمكنك التواصل معنا على واتساب أو عبر الروابط الأخرى أسفل كل صفحة.',
+  'Arandas Tech (عرندس للتكنولوجيا) is a software business in Amman, Jordan, owned and run by Ehab Arandas. You can reach us on WhatsApp or through the other links at the foot of every page.': 'عرندس للتكنولوجيا (Arandas Tech) عمل برمجيات في عمّان، الأردن، يملكه ويديره إيهاب العرندس. يمكنك التواصل معنا على واتساب أو عبر الروابط الأخرى أسفل كل صفحة.',
   'What these terms cover': 'ما تشمله هذه الشروط',
   'These terms apply to this website, to the Zirr licences we sell and to the work we do for clients. When we sign a written quote or contract with you, it comes first wherever it differs from these terms.': 'تسري هذه الشروط على هذا الموقع، وعلى تراخيص زِرّ التي نبيعها، وعلى العمل الذي ننجزه للعملاء. وإذا وقّعنا معك عرض سعر أو عقداً مكتوباً، يُقدَّم على هذه الشروط حيثما اختلف عنها.',
   'Zirr licences': 'تراخيص زِرّ',
@@ -441,7 +441,7 @@ const ar = <String, String>{
   // Company pitch (Build. Fix. Automate.), 2026-12
   'Start a free pilot': 'ابدأ تجربة مجانية',
   'Zirr Boutique · commerce for fashion brands': 'زِرّ بوتيك · تجارة إلكترونية لعلامات الأزياء',
-  'Arandas Tech · Build. Fix. Automate.': 'العرندس للتكنولوجيا · نبني. نُصلح. نُؤتمت.',
+  'Arandas Tech · Build. Fix. Automate.': 'عرندس للتكنولوجيا · نبني. نُصلح. نُؤتمت.',
   'Software that runs your company, in Arabic and English': 'برمجيات تُدير شركتك، بالعربية والإنجليزية',
   'We build custom platforms and AI agents for companies and multi-branch businesses, fix and upgrade the systems you already run, and make Zirr, our ERP, point of sale and commerce suite.': 'نبني المنصات المخصّصة ووكلاء الذكاء الاصطناعي للشركات والمجموعات متعددة الفروع، ونُصلح الأنظمة التي تعمل عليها ونطوّرها، ونصنع زِرّ، منظومتنا لتخطيط الموارد ونقاط البيع والتجارة الإلكترونية.',
   'See our services': 'اطّلع على خدماتنا',
@@ -468,7 +468,7 @@ const ar = <String, String>{
   'We run it for you, or your developers do': 'نشغّله لك، أو يشغّله مطوّروك',
   'We set it up and run it for your company, quoted by the number of branches. Code licences are paid through PayPal and arrive by email within 24 hours.':
       'نجهّزه ونشغّله لشركتك بسعر يعتمد على عدد الفروع. تُدفع تراخيص الكود عبر PayPal وتصلك بالبريد خلال 24 ساعة.',
-  'Hi Arandas Tech team, I would like to talk about a project for our company.': 'مرحباً فريق العرندس للتكنولوجيا، أودّ الحديث عن مشروع لشركتنا.',
+  'Hi Arandas Tech team, I would like to talk about a project for our company.': 'مرحباً فريق عرندس للتكنولوجيا، أودّ الحديث عن مشروع لشركتنا.',
   'Services · Build. Fix. Automate.': 'الخدمات · نبني. نُصلح. نُؤتمت.',
   'Platforms, AI agents and system upgrades for companies': 'منصات ووكلاء ذكاء اصطناعي وتطوير أنظمة للشركات',
   'We build the platform your company needs, add AI agents that take repetitive work off your team, and fix and modernize the systems you already run. Fixed scopes, weekly demos, Arabic and English.': 'نبني المنصة التي تحتاجها شركتك، ونضيف وكلاء ذكاء اصطناعي يرفعون العمل المتكرر عن فريقك، ونُصلح الأنظمة التي تعمل عليها ونحدّثها. نطاق عمل ثابت، وعروض أسبوعية، بالعربية والإنجليزية.',
@@ -479,7 +479,7 @@ const ar = <String, String>{
   'What companies ask us': 'ما تسألنا عنه الشركات',
   'Have a system to build, fix or automate?': 'عندك نظام تريد بناءه أو إصلاحه أو أتمتته؟',
   'Zirr: ready-made systems for companies with branches': 'زِرّ: أنظمة جاهزة للشركات متعددة الفروع',
-  'Zirr is our business suite: ERP for stock, buying and the books, a point of sale in every branch, and online commerce, in Arabic and English. Start with one product and add the others as you grow. Made, run and supported by Arandas Tech in Amman.': 'زِرّ منظومتنا لإدارة الأعمال: نظام ERP للمخزون والمشتريات والحسابات، ونقطة بيع في كل فرع، وتجارة إلكترونية، بالعربية والإنجليزية. ابدأ بمنتج واحد وأضف البقية مع نموّك. تصنعه وتشغّله وتدعمه العرندس للتكنولوجيا في عمّان.',
+  'Zirr is our business suite: ERP for stock, buying and the books, a point of sale in every branch, and online commerce, in Arabic and English. Start with one product and add the others as you grow. Made, run and supported by Arandas Tech in Amman.': 'زِرّ منظومتنا لإدارة الأعمال: نظام ERP للمخزون والمشتريات والحسابات، ونقطة بيع في كل فرع، وتجارة إلكترونية، بالعربية والإنجليزية. ابدأ بمنتج واحد وأضف البقية مع نموّك. تصنعه وتشغّله وتدعمه عرندس للتكنولوجيا في عمّان.',
   'Tell us what your company runs': 'أخبرنا بما تديره شركتك',
   'Three products, one team behind them': 'ثلاثة منتجات، وفريق واحد خلفها',
   'Why companies pick Zirr': 'لماذا تختار الشركات زِرّ',
