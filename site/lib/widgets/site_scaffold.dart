@@ -89,7 +89,7 @@ class _LogoState extends State<_Logo> {
 }
 
 /// The Arandas Tech logo: the name in bold ink with one saffron pixel over the "a" of "das", like the dot of an i.
-/// In Arabic the name stands as العرندس للتكنولوجيا and the pixel sits at its end. web/favicon.svg and the boot screen
+/// In Arabic the name stands as عرندس للتكنولوجيا and the pixel sits at its end. web/favicon.svg and the boot screen
 /// in web/index.html draw the small monogram (the A on a teal tile, with the same pixel for its crossbar).
 class _Wordmark extends StatelessWidget {
   const _Wordmark();

@@ -185,6 +185,19 @@ class Content {
       image: 'assets/images/zirr-boutique.jpg',
       links: [SiteLink('See Zirr Boutique', Routes.boutique)],
     ),
+    CaseStudy(
+      slug: 'zirr-invoice',
+      title: 'Zirr Invoice',
+      sector: 'E-invoicing',
+      summary:
+          'E-invoicing for companies in Jordan: sales tax invoices and credit invoices sent to JoFotara, with the QR code it returns, in Arabic and English.',
+      challenge: '',
+      built: [],
+      results: [],
+      stack: ['Flutter', 'Supabase'],
+      image: 'assets/images/invoice-cleared.jpg',
+      links: [SiteLink('See Zirr Invoice', Routes.invoice)],
+    ),
   ];
 
   /// Why companies pick Zirr, on the Zirr page.
@@ -193,7 +206,7 @@ class Content {
     Feature(
       Glyph.receipt,
       'Ready for Jordan',
-      'Jordanian dinars and the personal data protection law in every product, and JoFotara e-invoices in Zirr Retail.',
+      'Jordanian dinars and the personal data protection law in every product, and JoFotara e-invoices in Zirr Invoice and Zirr Retail.',
     ),
     Feature(Glyph.pos, 'Branches keep selling offline', 'Each till saves its sales on the device first and sends them when the internet is back.'),
     Feature(Glyph.code, 'Run by us, or by your team', 'We set Zirr up and run it for you, or license the source code to your own developers.'),
@@ -216,6 +229,11 @@ class Content {
     ),
     ZirrFit('Tills in several shops', slug: 'zirr-pos', why: 'Barcodes, split payments, shifts and stock, installed and set up in each branch.'),
     ZirrFit('A brand that sells online', slug: 'zirr-boutique', why: 'An editorial store with colour and size variants, promotion codes and card checkout.'),
+    ZirrFit(
+      'Any company that issues tax invoices',
+      slug: 'zirr-invoice',
+      why: 'Sales tax invoices and credit invoices sent to JoFotara, checked first, with the QR code kept on each one.',
+    ),
   ];
 
   /// What companies ask before they choose, on the Zirr page. Every answer is true of the products as they are.
@@ -231,9 +249,9 @@ class Content {
     Faq('Is it in Arabic?', 'Yes. Every Zirr product works in Arabic and English, right to left where it should be, and Zirr POS prints Arabic receipts.'),
     Faq(
       'Does it send e-invoices to JoFotara?',
-      'Zirr Retail sends every sale to Jordan’s national e-invoicing system, with its QR code on the receipt. For Zirr POS or Zirr Boutique, ask us about adding it.',
+      'Yes. Zirr Invoice sends a company’s tax invoices to Jordan’s national e-invoicing system, and Zirr Retail sends every sale, with its QR code on the receipt. For Zirr POS or Zirr Boutique, ask us about adding it.',
     ),
-    Faq('What is coming next?', 'Zirr Invoice, for e-invoicing through JoFotara, is in development. Zirr HR and Zirr CRM follow it.'),
+    Faq('What is coming next?', 'Zirr HR, for staff, leave and payroll, then Zirr CRM for sales teams.'),
     Faq(
       'Who owns the code?',
       'When we run Zirr for you, your data is yours and you can take it with you. A licence gives your developers the full source code for the company it covers; the product itself stays ours, so we can keep improving it.',
@@ -334,6 +352,107 @@ class Content {
   static const boutiqueLinks = [
     SiteLink('Open the store', 'https://vanguard-demo-sigma.vercel.app'),
     SiteLink('Book a free demo', '/contact?about=zirr-boutique'),
+  ];
+
+  // ---------------------------------------------------------------- Zirr Invoice
+
+  /// How a company starts sending its invoices to JoFotara, in order.
+  static const invoiceSteps = [
+    Feature(Glyph.lock, 'Link JoFotara once', 'Paste the Client ID and Secret Key from your JoFotara portal. We do it with you on a call.'),
+    Feature(
+      Glyph.receipt,
+      'Write the invoice',
+      'Pick the customer and the items. Discounts, exempt and zero-rated lines and the 16% sales tax add up to the fils.',
+    ),
+    Feature(Glyph.rocket, 'Send it to JoFotara', 'Zirr Invoice checks every rule it can first, then sends it and keeps the answer and the QR code.'),
+    Feature(Glyph.chart, 'Fix what comes back', 'A rejected invoice shows JoFotara’s reason. A cleared one is corrected with a credit invoice.'),
+  ];
+
+  static const invoiceFeatures = [
+    Feature(Glyph.receipt, 'Sales tax invoices', 'Cash or on credit, numbered in order, with the buyer’s tax number, national ID or personal number.'),
+    Feature(
+      Glyph.test,
+      'Checked before it goes',
+      'A missing customer, a discount bigger than its line or a credit above the original is caught before anything reaches JoFotara.',
+    ),
+    Feature(Glyph.docs, 'Credit invoices', 'Correct a cleared invoice. The database refuses a credit larger than the original.'),
+    Feature(Glyph.chart, 'A dashboard for finance', 'Cleared sales and sales tax this month, invoices waiting to go, and rejections to fix.'),
+    Feature(Glyph.chat, 'Zirr Agent built in', 'Ask why an invoice was rejected or what you owe in sales tax, or have it draft an invoice from one sentence.'),
+    Feature(Glyph.language, 'Arabic and English', 'Every screen in both languages, right to left in Arabic, on phones, tablets, laptops and the web.'),
+  ];
+
+  /// The three plans, per company and per month. Prices approved by the owner on 4 December 2026.
+  static const invoiceOffers = [
+    Offer(
+      name: 'Essentials',
+      price: '39 JOD a month',
+      summary: 'For a company that issues up to 300 invoices a month.',
+      points: ['Invoices and credit invoices sent to JoFotara', 'Zirr Agent in Arabic and English', 'Help on WhatsApp in working hours'],
+      link: SiteLink(
+        'Ask on WhatsApp',
+        'https://wa.me/962791568798?text=Hi%20Arandas%20Tech%20team%2C%20I%20would%20like%20Zirr%20Invoice%20Essentials%20(39%20JOD%20a%20month).',
+      ),
+    ),
+    Offer(
+      name: 'Business',
+      price: '89 JOD a month',
+      summary: 'For a company that issues up to 1,500 invoices a month.',
+      points: ['Everything in Essentials', 'We link JoFotara and bring in your customers and items', 'Faster answers on WhatsApp'],
+      link: SiteLink(
+        'Ask on WhatsApp',
+        'https://wa.me/962791568798?text=Hi%20Arandas%20Tech%20team%2C%20I%20would%20like%20Zirr%20Invoice%20Business%20(89%20JOD%20a%20month).',
+      ),
+    ),
+    Offer(
+      name: 'Enterprise',
+      price: '179 JOD a month',
+      summary: 'For a company with no ceiling on its invoices.',
+      points: ['Everything in Business', 'A training session for your accounts team', 'Answers the same working day'],
+      link: SiteLink(
+        'Ask on WhatsApp',
+        'https://wa.me/962791568798?text=Hi%20Arandas%20Tech%20team%2C%20I%20would%20like%20Zirr%20Invoice%20Enterprise%20(179%20JOD%20a%20month).',
+      ),
+    ),
+  ];
+
+  /// What a finance team can ask Zirr Agent, as the app suggests it.
+  static const invoiceAgentPrompts = [
+    'Why was the last invoice rejected?',
+    'How much sales tax did we invoice this month?',
+    'Draft an invoice for three consulting hours',
+  ];
+
+  static const invoiceLinks = [
+    SiteLink('Book a free demo', '/contact?about=zirr-invoice'),
+    SiteLink(
+      'Ask on WhatsApp',
+      'https://wa.me/962791568798?text=Hi%20Arandas%20Tech%20team%2C%20I%20would%20like%20to%20know%20more%20about%20Zirr%20Invoice.',
+    ),
+  ];
+
+  /// What finance teams ask before they switch. Every answer is true of Zirr Invoice as it is.
+  static const invoiceFaqs = [
+    Faq(
+      'Do we have to send our invoices through JoFotara?',
+      'Yes. Jordan’s Income and Sales Tax Department requires invoices to go through JoFotara, its national e-invoicing system, and since April 2025 that covers sales to companies, to consumers and to the government.',
+    ),
+    Faq(
+      'Can we try it before we pay?',
+      'JoFotara has no test system, so every invoice sent is real. Book a demo and we show you Zirr Invoice on your own kind of invoices first, then link your JoFotara account with you.',
+    ),
+    Faq(
+      'What happens when JoFotara rejects an invoice?',
+      'The invoice shows JoFotara’s reason, and Zirr Agent explains it in plain words. Fix it and send it again.',
+    ),
+    Faq(
+      'We already use Zirr Retail or Zirr POS. Do we start again?',
+      'No. Every Zirr product shares one login and one company account, so Zirr Invoice is added to the company you already run, with the same people.',
+    ),
+    Faq(
+      'Where is our data kept?',
+      'On Supabase in Frankfurt, Germany, behind row-level security, so each company sees only its own invoices. Your JoFotara keys are stored on the server, never in the browser.',
+    ),
+    Faq('Is there a setup fee or a contract?', 'No setup fee. You pay month by month and can stop at the end of any month.'),
   ];
 
   // ---------------------------------------------------------------- Zirr Retail
@@ -475,6 +594,7 @@ class Content {
     'A demo of Zirr Retail',
     'A demo of Zirr POS',
     'A demo of Zirr Boutique',
+    'A demo of Zirr Invoice',
     'A Zirr product',
     'Something else',
   ];
@@ -484,6 +604,7 @@ class Content {
     (slug: 'zirr-retail', type: 'A demo of Zirr Retail'),
     (slug: 'zirr-pos', type: 'A demo of Zirr POS'),
     (slug: 'zirr-boutique', type: 'A demo of Zirr Boutique'),
+    (slug: 'zirr-invoice', type: 'A demo of Zirr Invoice'),
   ];
 
   /// The form's subject for `/contact?about=[slug]`, or null when [slug] is not a product with a demo.
@@ -509,7 +630,7 @@ class Content {
       summary: 'The rules for using this site, buying a Zirr licence and working with us on a project.',
       parts: [
         LegalPart('Who we are', [
-          'Arandas Tech (العرندس للتكنولوجيا) is a software business in Amman, Jordan, owned and run by Ehab Arandas. You can reach us on WhatsApp or through the other links at the foot of every page.',
+          'Arandas Tech (عرندس للتكنولوجيا) is a software business in Amman, Jordan, owned and run by Ehab Arandas. You can reach us on WhatsApp or through the other links at the foot of every page.',
         ]),
         LegalPart('What these terms cover', [
           'These terms apply to this website, to the Zirr licences we sell and to the work we do for clients. When we sign a written quote or contract with you, it comes first wherever it differs from these terms.',
@@ -604,21 +725,24 @@ class Content {
       ...retailFeatures,
       ...posFeatures,
       ...boutiqueFeatures,
+      ...invoiceSteps,
+      ...invoiceFeatures,
     ]) {
       yield f.title;
       yield f.body;
     }
-    for (final o in [...agencyOffers, ...retailOffers, ...posOffers, ...boutiqueOffers]) {
+    for (final o in [...agencyOffers, ...retailOffers, ...posOffers, ...boutiqueOffers, ...invoiceOffers]) {
       yield* [o.name, o.price, o.summary, ...o.points];
       if (o.link != null) yield o.link!.label;
     }
-    for (final q in [...agencyFaqs, ...zirrFaqs]) yield* [q.question, q.answer];
+    for (final q in [...agencyFaqs, ...zirrFaqs, ...invoiceFaqs]) yield* [q.question, q.answer];
     yield* agencyIncludes;
     yield* retailInTheBox;
     yield* posInTheBox;
     yield* boutiqueInTheBox;
+    yield* invoiceAgentPrompts;
     for (final f in zirrFits) yield* [f.shop, f.why];
-    for (final l in [...retailLinks, ...posLinks, ...boutiqueLinks, ...contactLinks]) yield l.label;
+    for (final l in [...retailLinks, ...posLinks, ...boutiqueLinks, ...invoiceLinks, ...contactLinks]) yield l.label;
     for (final c in [...caseStudies, ...zirrProducts]) {
       yield* [c.title, c.sector, c.summary, ...c.built, ...c.results, for (final l in c.links) l.label];
       if (c.challenge.isNotEmpty) yield c.challenge;

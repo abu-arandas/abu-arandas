@@ -7,7 +7,7 @@ class Brand {
   static const name = 'Arandas Tech';
 
   /// The company's name in Arabic.
-  static const nameAr = 'العرندس للتكنولوجيا';
+  static const nameAr = 'عرندس للتكنولوجيا';
 
   /// The company's product line for companies, also the translation key for [productLineAr]. Zirr (زِرّ) is "button": the
   /// one on a shirt and the one on a screen.

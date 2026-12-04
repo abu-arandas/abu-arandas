@@ -32,7 +32,7 @@ switches. Any other address shows the not-found page.
 
 ## Brand
 
-Arandas Tech (العرندس للتكنولوجيا) is the company; Zirr (زِرّ, "button") is its business suite for companies. The company's
+Arandas Tech (عرندس للتكنولوجيا) is the company; Zirr (زِرّ, "button") is its business suite for companies. The company's
 palette is deep teal #0E5E6F, saffron #E8A33D (always with dark text), ink #121417 and warm sand #F5F1EA, set in
 `lib/config/brand.dart`, with the Rubik font. The logo is a wordmark: the name in bold ink with one saffron pixel over
 the "a" of "das", drawn in `lib/widgets/site_scaffold.dart` (`_Wordmark`); the lockups are in `../assets/brand/`

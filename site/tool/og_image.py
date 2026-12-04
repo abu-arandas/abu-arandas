@@ -51,8 +51,8 @@ def main():
         draw.text(((WIDTH - width) / 2, top), text, font=text_font, fill=colour, **options)
 
     centred('Software company in Amman, Jordan', 342, font(36, 'Medium'), SAND)
-    centred('Flutter apps for businesses and agencies · Zirr, our software for shops', 396, font(26, 'Regular'), MIST)
-    centred('العرندس للتكنولوجيا · تطبيقات للشركات والوكالات، وبرامج زِرّ للمحلات', 438, font(28, 'Regular', arabic=True),
+    centred('Build. Fix. Automate. · Platforms, AI agents and Zirr for companies', 396, font(26, 'Regular'), MIST)
+    centred('عرندس للتكنولوجيا · منصّات ووكلاء ذكاء اصطناعي وبرامج زِرّ للشركات', 438, font(28, 'Regular', arabic=True),
             MIST, direction='rtl', language='ar')
     draw.rounded_rectangle(((WIDTH - 64) // 2, 515, (WIDTH + 64) // 2, 521), 3, fill=SAFFRON)
     centred('arandas.tech', 538, font(28, 'Medium'), SAFFRON)

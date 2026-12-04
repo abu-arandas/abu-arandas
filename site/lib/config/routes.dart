@@ -5,6 +5,7 @@ import '../views/boutique_page.dart';
 import '../views/case_study_page.dart';
 import '../views/contact_page.dart';
 import '../views/home_page.dart';
+import '../views/invoice_page.dart';
 import '../views/legal_page.dart';
 import '../views/not_found_page.dart';
 import '../views/pos_page.dart';
@@ -23,6 +24,7 @@ class Routes {
   static const retail = '/zirr/retail';
   static const pos = '/zirr/pos';
   static const boutique = '/zirr/boutique';
+  static const invoice = '/zirr/invoice';
   static const work = '/work';
   static const contact = '/contact';
   static const terms = '/terms';
@@ -39,7 +41,7 @@ class Routes {
   /// One case study, by its slug.
   static String caseStudy(String slug) => '$work/$slug';
 
-  static const _fixed = {home, services, zirr, retail, pos, boutique, work, contact, terms, privacy, refunds, notFound, oldAgencies, oldRetail};
+  static const _fixed = {home, services, zirr, retail, pos, boutique, invoice, work, contact, terms, privacy, refunds, notFound, oldAgencies, oldRetail};
 
   /// Whether [name] is one of the site's addresses, ignoring a query and a trailing slash.
   static bool isKnown(String name) {
@@ -69,6 +71,7 @@ final appPages = [
   _page(Routes.oldRetail, () => const RetailPage()),
   _page(Routes.pos, () => const PosPage()),
   _page(Routes.boutique, () => const BoutiquePage()),
+  _page(Routes.invoice, () => const InvoicePage()),
   _page(Routes.work, () => const WorkPage()),
   _page('${Routes.work}/:slug', () => CaseStudyPage(slug: Get.parameters['slug'] ?? '')),
   _page(Routes.contact, () => const ContactPage()),
