@@ -40,10 +40,10 @@ class ZirrPage extends StatelessWidget {
       ),
       PageSection(
         eyebrow: 'The Zirr line',
-        title: 'Four products, one team behind them',
+        title: 'Three products, one team behind them',
         child: GridRow(
           gutter: 20,
-          children: [for (final product in Content.zirrProducts) GridCol(md: 6, lg: 3, child: CaseStudyCard(product, hasPage: false))],
+          children: [for (final product in Content.zirrProducts) GridCol(md: 6, lg: 4, child: CaseStudyCard(product, hasPage: false))],
         ),
       ),
       const PageSection(eyebrow: 'Why companies pick Zirr', title: 'Made for how companies here work', child: FeatureGrid(Content.zirrReasons)),

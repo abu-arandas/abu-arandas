@@ -72,10 +72,6 @@ An editorial online store with its own back office: colour and size variants wit
 
 `Flutter Web` `Supabase`
 
-### Coming next
-
-**Zirr Invoice**, for e-invoicing through Jordan's JoFotara system, is in development. Zirr HR and Zirr CRM follow it.
-
 ### Zirr Starter
 
 The Flutter and Supabase template every Arandas Tech system starts from: one folder structure, sign-in and roles, Arabic and English with a check for missing translations, row-level security with SQL tests, CI and docs from day one. Every client gets the same structure in the code we hand over.
