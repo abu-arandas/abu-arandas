@@ -74,7 +74,7 @@ const ar = <String, String>{
   'Ways to work': 'طرق العمل',
   'Pick how we work with you': 'اختر طريقة عملنا معك',
   'Prices depend on the scope. Send a brief and you get a written quote within two working days.':
-      'السعر يعتمد على نطاق العمل. أرسل الفكرة وتصلك عرض سعر مكتوب خلال يومَي عمل.',
+      'السعر يعتمد على نطاق العمل. أرسل الفكرة ويصلك عرض سعر مكتوب خلال يومَي عمل.',
   'Project': 'مشروع',
   'Fixed price': 'سعر ثابت',
   'A written scope and a fixed quote': 'نطاق عمل مكتوب وسعر ثابت',
@@ -154,7 +154,7 @@ const ar = <String, String>{
   'What we built': 'ما بنيناه',
   'Results': 'النتائج',
   'More case studies': 'دراسات حالة أخرى',
-  'One app for a fashion retailer’s shop, tills and books': 'تطبيق واحد لمتجر محل الأزياء وكاشيراته وحساباته',
+  'One app for a fashion retailer’s shop, tills and books': 'تطبيق واحد لمحل أزياء: متجره الإلكتروني وكاشيراته وحساباته',
   'Retail': 'التجزئة',
   'The online shop, a till in every branch, stock, purchasing and accounts for retailers selling in Jordan and the UAE, in one Flutter project.':
       'المتجر الإلكتروني وكاشير في كل فرع والمخزون والمشتريات والحسابات لمحلات تبيع في الأردن والإمارات، في مشروع Flutter واحد.',
@@ -183,7 +183,7 @@ const ar = <String, String>{
   'Every screen on the live Supabase catalogue, with no sample data in the app': 'كل الشاشات على كتالوج Supabase المباشر، بلا بيانات نموذجية في التطبيق',
   'A live store anyone can open': 'متجر مباشر يفتحه أي أحد',
   'Services kept free of the UI framework, so the logic stands on its own': 'خدمات منفصلة عن إطار الواجهة، فيبقى المنطق مستقلاً بذاته',
-  'Database rules proven by 163 SQL checks': 'قواعد قاعدة البيانات تثبتها 163 فحصاً بلغة SQL',
+  'Database rules proven by 163 SQL checks': 'قواعد قاعدة البيانات يثبتها 163 فحصاً بلغة SQL',
   'Open the store': 'افتح المتجر',
   'Internal tooling': 'أدوات داخلية',
   'A Flutter and Supabase template with one folder structure, house lint rules, CI, row-level security tests and a one-file rebrand.':
@@ -194,7 +194,7 @@ const ar = <String, String>{
   'A 12-column responsive grid with no layout dependency': 'شبكة متجاوبة من 12 عموداً دون مكتبة تصميم خارجية',
   'Arabic and English with a check that fails on a missing translation': 'العربية والإنجليزية مع فحص يفشل عند نقص ترجمة',
   'Row-level security with SQL tests, and real data only': 'أمان على مستوى الصفوف مع اختبارات SQL، وبيانات حقيقية فقط',
-  'CI for format, analysis, the house rules, SQL tests and a web build': 'CI للتنسيق والتحليل وقواعد البيت واختبارات SQL وبناء الويب',
+  'CI for format, analysis, the house rules, SQL tests and a web build': 'CI للتنسيق والتحليل وقواعدنا الخاصة واختبارات SQL وبناء الويب',
   'New projects start with working sign-in, languages and CI': 'تبدأ المشاريع الجديدة بتسجيل دخول ولغات وCI تعمل',
   'This website is built from it': 'هذا الموقع مبني منه',
   'Agencies get the same structure in every app we hand over': 'تحصل الوكالات على البنية نفسها في كل تطبيق نسلّمه',
@@ -394,7 +394,7 @@ const ar = <String, String>{
   'A dashboard, products, orders and promotions, with roles so each person sees their part.':
       'لوحة متابعة ومنتجات وطلبات وعروض، مع أدوار فيرى كل شخص ما يخصّه.',
   'The full Flutter Web source code: the store and its back office': 'كود Flutter Web المصدري كاملاً: المتجر ولوحة إدارته',
-  'Supabase migrations with row-level security and 163 SQL checks': 'ملفات قاعدة بيانات Supabase مع أمان على مستوى الصفوف و163 فحص SQL',
+  'Supabase migrations with row-level security and 163 SQL checks': 'ملفات قاعدة بيانات Supabase مع أمان على مستوى الصفوف و163 فحصاً بلغة SQL',
   'Stripe checkout behind a small adapter you can swap': 'دفع Stripe خلف طبقة صغيرة تستطيع استبدالها',
   'Terms, privacy and returns pages, and search-friendly pages': 'صفحات للشروط والخصوصية والإرجاع، وصفحات تفهمها محركات البحث',
   'Bug fixes for 6 months from your purchase': 'إصلاح الأخطاء لمدة 6 أشهر من تاريخ الشراء',
@@ -484,7 +484,7 @@ const ar = <String, String>{
       'نعرض لك النظام في مكالمة، بالعربية أو الإنجليزية، ثم نخطّط معك لتشغيله في فروعك.',
   'A software company in Amman. We build, fix and automate business software for companies, and make Zirr.':
       'شركة برمجيات في عمّان. نبني برمجيات الأعمال للشركات ونُصلحها ونُؤتمتها، ونصنع زِرّ.',
-  'building business apps for clients': 'نبني تطبيقات الأعمال للعملاء منذ',
+  'building business apps for clients': 'منذ هذا العام نبني تطبيقات الأعمال للعملاء',
   'platforms from one codebase: Android, iOS, web and desktop': 'منصات من كود واحد: أندرويد وiOS والويب وسطح المكتب',
   'Zirr products live: ERP, point of sale and commerce': 'منتجات زِرّ تعمل الآن: ERP ونقاط البيع والتجارة الإلكترونية',
   'Custom platforms': 'منصات مخصّصة',
