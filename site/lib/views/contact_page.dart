@@ -104,8 +104,16 @@ class _ContactFormState extends State<ContactForm> {
         const SizedBox(height: 16),
         DropdownButtonFormField<String>(
           initialValue: _type,
+          // Fill the field's width and end a long choice in "...", so it never runs under the arrow on a phone.
+          isExpanded: true,
           decoration: InputDecoration(labelText: 'What is it about?'.tr),
-          items: [for (final t in Content.projectTypes) DropdownMenuItem(value: t, child: Text(t.tr))],
+          items: [
+            for (final t in Content.projectTypes)
+              DropdownMenuItem(
+                value: t,
+                child: Text(t.tr, maxLines: 1, overflow: TextOverflow.ellipsis),
+              ),
+          ],
           onChanged: (value) => setState(() => _type = value ?? _type),
         ),
         const SizedBox(height: 16),
