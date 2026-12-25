@@ -387,7 +387,7 @@ const ar = <String, String>{
   'Checkout that adds up': 'دفع حساباته مضبوطة',
   'The database checks every price and takes the exact stock in one step, so nothing oversells.':
       'قاعدة البيانات تتحقق من كل سعر وتخصم المخزون بدقة في خطوة واحدة، فلا يُباع ما نفد.',
-  'Card payments': 'الدفع بالبطاقة',
+  'Pay on delivery or by card': 'الدفع عند الاستلام أو بالبطاقة',
   'Pay on delivery from the first day, Stripe or PayTabs when you are ready. The browser can never mark an order paid.':
       'الدفع عند الاستلام من أول يوم، وعبر Stripe أو PayTabs متى جهزت. ولا يستطيع المتصفح أبداً أن يعلّم طلباً بأنه مدفوع.',
   'A back office for your team': 'لوحة إدارة لفريقك',
