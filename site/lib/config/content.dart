@@ -181,7 +181,7 @@ class Content {
       challenge: '',
       built: [],
       results: [],
-      stack: ['Flutter Web', 'Supabase', 'Stripe'],
+      stack: ['Flutter Web', 'Supabase', 'Stripe', 'PayTabs'],
       image: 'assets/images/zirr-boutique.jpg',
       links: [SiteLink('See Zirr Boutique', Routes.boutique)],
     ),
@@ -295,14 +295,20 @@ class Content {
     Feature(Glyph.stock, 'Colour and size variants', 'Each colour has its own sizes, and each size its own price and stock, chosen in one tap.'),
     Feature(Glyph.receipt, 'Promotion codes with rules', 'Percentage, fixed and free-shipping codes with minimum orders, limits, dates and categories.'),
     Feature(Glyph.lock, 'Checkout that adds up', 'The database checks every price and takes the exact stock in one step, so nothing oversells.'),
-    Feature(Glyph.handshake, 'Card payments', 'Stripe checkout when you are ready for it. The browser can never mark an order paid.'),
+    Feature(
+      Glyph.handshake,
+      'Pay on delivery or by card',
+      'Pay on delivery from the first day, Stripe or PayTabs when you are ready. The browser can never mark an order paid.',
+    ),
     Feature(Glyph.chart, 'A back office for your team', 'A dashboard, products, orders and promotions, with roles so each person sees their part.'),
   ];
 
   static const boutiqueInTheBox = [
     'The full Flutter Web source code: the store and its back office',
-    'Supabase migrations with row-level security and 163 SQL checks',
-    'Stripe checkout behind a small adapter you can swap',
+    'Supabase migrations with row-level security and 262 SQL checks',
+    'Stripe and PayTabs checkout behind a small adapter you can swap',
+    'English and Arabic, with an Arabic name for every piece and colour',
+    'A guide with pictures: set it up, put your logo and words in, go online',
     'Terms, privacy and returns pages, and search-friendly pages',
     'Bug fixes for 6 months from your purchase',
   ];
@@ -330,10 +336,7 @@ class Content {
     ),
   ];
 
-  static const boutiqueLinks = [
-    SiteLink('Open the store', 'https://vanguard-demo-sigma.vercel.app'),
-    SiteLink('Book a free demo', '/contact?about=zirr-boutique'),
-  ];
+  static const boutiqueLinks = [SiteLink('Open the store', 'https://zirr-boutique.vercel.app'), SiteLink('Book a free demo', '/contact?about=zirr-boutique')];
 
   // ---------------------------------------------------------------- Zirr Retail
 
@@ -416,23 +419,23 @@ class Content {
       slug: 'vanguard',
       title: 'A premium fashion store with its own back office',
       sector: 'E-commerce',
-      summary: 'An editorial Flutter Web storefront with colour and size variants, promotion rules and Stripe checkout, and an admin panel for the team.',
+      summary: 'An editorial Flutter Web storefront with colour and size variants, promotion rules and card checkout, and an admin panel for the team.',
       challenge: 'A premium fashion brand needs variants with their own price and stock, promotion codes with rules, and a back office its staff can run without a developer.',
       built: [
         'A storefront with nested colour and size variants, each with its own price and stock',
         'A promotions engine with codes, limits and rules',
-        'Stripe checkout',
+        'Stripe and PayTabs checkout',
         'A role-based back office for products, orders and promotions',
         'Every screen on the live Supabase catalogue, with no sample data in the app',
       ],
       results: [
         'A live store anyone can open',
         'Services kept free of the UI framework, so the logic stands on its own',
-        'Database rules proven by 163 SQL checks',
+        'Database rules proven by 262 SQL checks',
       ],
-      stack: ['Flutter Web', 'Supabase', 'Stripe'],
+      stack: ['Flutter Web', 'Supabase', 'Stripe', 'PayTabs'],
       image: 'assets/images/zirr-boutique.jpg',
-      links: [SiteLink('Open the store', 'https://vanguard-demo-sigma.vercel.app')],
+      links: [SiteLink('Open the store', 'https://zirr-boutique.vercel.app')],
     ),
     CaseStudy(
       slug: 'starter',

@@ -68,7 +68,7 @@ Every sale is saved on the device first, so each branch keeps selling when the i
 
 An editorial online store with its own back office: colour and size variants with their own stock, promotion codes with rules, and card checkout.
 
-[Open the store](https://vanguard-demo-sigma.vercel.app)
+[Open the store](https://zirr-boutique.vercel.app)
 
 `Flutter Web` `Supabase`
 
