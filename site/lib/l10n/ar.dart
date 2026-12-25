@@ -172,18 +172,18 @@ const ar = <String, String>{
   'See Zirr Retail': 'تعرّف على زِرّ للتجزئة',
   'A premium fashion store with its own back office': 'متجر أزياء راقٍ بلوحة إدارة خاصة',
   'E-commerce': 'التجارة الإلكترونية',
-  'An editorial Flutter Web storefront with colour and size variants, promotion rules and Stripe checkout, and an admin panel for the team.':
-      'واجهة متجر Flutter Web بطابع مجلّات الأزياء، بألوان ومقاسات وقواعد عروض ودفع عبر Stripe، ولوحة إدارة للفريق.',
+  'An editorial Flutter Web storefront with colour and size variants, promotion rules and card checkout, and an admin panel for the team.':
+      'واجهة متجر Flutter Web بطابع مجلّات الأزياء، بألوان ومقاسات وقواعد عروض ودفع بالبطاقة، ولوحة إدارة للفريق.',
   'A premium fashion brand needs variants with their own price and stock, promotion codes with rules, and a back office its staff can run without a developer.':
       'تحتاج علامة الأزياء الراقية إلى خيارات لكلٍّ منها سعرها ومخزونها، ورموز عروض بقواعد، ولوحة إدارة يديرها فريقها دون مطوّر.',
   'A storefront with nested colour and size variants, each with its own price and stock': 'واجهة متجر بخيارات ألوان ومقاسات متداخلة، لكلٍّ منها سعره ومخزونه',
   'A promotions engine with codes, limits and rules': 'محرّك عروض برموز وحدود وقواعد',
-  'Stripe checkout': 'الدفع عبر Stripe',
+  'Stripe and PayTabs checkout': 'الدفع عبر Stripe وPayTabs',
   'A role-based back office for products, orders and promotions': 'لوحة إدارة حسب الأدوار للمنتجات والطلبات والعروض',
   'Every screen on the live Supabase catalogue, with no sample data in the app': 'كل الشاشات على كتالوج Supabase المباشر، بلا بيانات نموذجية في التطبيق',
   'A live store anyone can open': 'متجر مباشر يفتحه أي أحد',
   'Services kept free of the UI framework, so the logic stands on its own': 'خدمات منفصلة عن إطار الواجهة، فيبقى المنطق مستقلاً بذاته',
-  'Database rules proven by 163 SQL checks': 'قواعد قاعدة البيانات يثبتها 163 فحصاً بلغة SQL',
+  'Database rules proven by 262 SQL checks': 'قواعد قاعدة البيانات يثبتها 262 فحصاً بلغة SQL',
   'Open the store': 'افتح المتجر',
   'Internal tooling': 'أدوات داخلية',
   'A Flutter and Supabase template with one folder structure, house lint rules, CI, row-level security tests and a one-file rebrand.':
@@ -388,14 +388,16 @@ const ar = <String, String>{
   'The database checks every price and takes the exact stock in one step, so nothing oversells.':
       'قاعدة البيانات تتحقق من كل سعر وتخصم المخزون بدقة في خطوة واحدة، فلا يُباع ما نفد.',
   'Card payments': 'الدفع بالبطاقة',
-  'Stripe checkout when you are ready for it. The browser can never mark an order paid.':
-      'دفع عبر Stripe متى جهزت له. ولا يستطيع المتصفح أبداً أن يعلّم طلباً بأنه مدفوع.',
+  'Pay on delivery from the first day, Stripe or PayTabs when you are ready. The browser can never mark an order paid.':
+      'الدفع عند الاستلام من أول يوم، وعبر Stripe أو PayTabs متى جهزت. ولا يستطيع المتصفح أبداً أن يعلّم طلباً بأنه مدفوع.',
   'A back office for your team': 'لوحة إدارة لفريقك',
   'A dashboard, products, orders and promotions, with roles so each person sees their part.':
       'لوحة متابعة ومنتجات وطلبات وعروض، مع أدوار فيرى كل شخص ما يخصّه.',
   'The full Flutter Web source code: the store and its back office': 'كود Flutter Web المصدري كاملاً: المتجر ولوحة إدارته',
-  'Supabase migrations with row-level security and 163 SQL checks': 'ملفات قاعدة بيانات Supabase مع أمان على مستوى الصفوف و163 فحصاً بلغة SQL',
-  'Stripe checkout behind a small adapter you can swap': 'دفع Stripe خلف طبقة صغيرة تستطيع استبدالها',
+  'Supabase migrations with row-level security and 262 SQL checks': 'ملفات قاعدة بيانات Supabase مع أمان على مستوى الصفوف و262 فحصاً بلغة SQL',
+  'Stripe and PayTabs checkout behind a small adapter you can swap': 'دفع عبر Stripe وPayTabs خلف طبقة صغيرة تستطيع استبدالها',
+  'English and Arabic, with an Arabic name for every piece and colour': 'بالعربية والإنجليزية، مع اسم عربي لكل قطعة ولون',
+  'A guide with pictures: set it up, put your logo and words in, go online': 'دليل بالصور: جهّز المتجر، وضع شعارك وكلماتك، ثم انشره',
   'Terms, privacy and returns pages, and search-friendly pages': 'صفحات للشروط والخصوصية والإرجاع، وصفحات تفهمها محركات البحث',
   'Bug fixes for 6 months from your purchase': 'إصلاح الأخطاء لمدة 6 أشهر من تاريخ الشراء',
   'The Zirr Boutique back office dashboard': 'لوحة متابعة زِرّ بوتيك',
