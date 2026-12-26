@@ -44,7 +44,7 @@ class SiteScaffold extends StatelessWidget {
   Widget build(BuildContext context) => Scaffold(
     appBar: _Header(current: current),
     endDrawer: context.isDesktop ? null : _Menu(current: current),
-    body: SelectionArea(child: ListView(children: [...sections, const _Footer()])),
+    body: SelectionArea(child: ListView(primary: true, children: [...sections, const _Footer()])),
   );
 }
 
