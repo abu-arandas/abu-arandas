@@ -319,20 +319,14 @@ class Content {
       price: r'$49',
       summary: 'For one store you own and run, selling your own goods.',
       points: ['Full Flutter and SQL source code', 'Change it as you like for your store', 'Bug fixes for 6 months'],
-      link: SiteLink(
-        'Ask on WhatsApp',
-        'https://wa.me/962791568798?text=Hi%20Arandas%20Tech%20team%2C%20I%20would%20like%20a%20Zirr%20Boutique%20Regular%20licence%20(%2449).',
-      ),
+      link: SiteLink('Buy with PayPal', 'https://www.paypal.com/ncp/payment/TF8FJFQ9JFWGJ'),
     ),
     Offer(
       name: 'Extended licence',
       price: r'$149',
       summary: 'For one store you build for a client, or run as a service.',
       points: ['Full Flutter and SQL source code', 'Deliver it to one client, or host it for other shops', 'Bug fixes for 6 months'],
-      link: SiteLink(
-        'Ask on WhatsApp',
-        'https://wa.me/962791568798?text=Hi%20Arandas%20Tech%20team%2C%20I%20would%20like%20a%20Zirr%20Boutique%20Extended%20licence%20(%24149).',
-      ),
+      link: SiteLink('Buy with PayPal', 'https://www.paypal.com/ncp/payment/FH5VFUK2KVTSW'),
     ),
   ];
 

@@ -403,8 +403,8 @@ const ar = <String, String>{
   'The Zirr Boutique back office dashboard': 'لوحة متابعة زِرّ بوتيك',
   'Licences': 'التراخيص',
   'One store, or one for a client': 'متجر لك، أو متجر لعميلك',
-  'Each licence covers one store with its own web address and database. Message us to buy: we send a PayPal invoice, then the code by email.':
-      'كل ترخيص يغطي متجراً واحداً بعنوانه وقاعدة بياناته. راسلنا للشراء: نرسل لك فاتورة PayPal، ثم الكود بالبريد.',
+  'Each licence covers one store with its own web address and database. Pay through PayPal, and the code arrives by email within 24 hours.':
+      'كل ترخيص يغطي متجراً واحداً بعنوانه وقاعدة بياناته. ادفع عبر PayPal ويصلك الكود بالبريد خلال 24 ساعة.',
   'Regular licence': 'الترخيص العادي',
   'For one store you own and run, selling your own goods.': 'لمتجر واحد تملكه وتديره وتبيع فيه بضاعتك.',
   'Change it as you like for your store': 'عدّل فيه كما تريد لمتجرك',
