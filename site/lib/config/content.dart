@@ -488,6 +488,7 @@ class Content {
     SiteLink('WhatsApp', Brand.whatsAppLink()),
     if (Brand.email != null) const SiteLink('Email', 'mailto:${Brand.email}'),
     const SiteLink('Facebook', Brand.facebook),
+    const SiteLink('LinkedIn', Brand.linkedIn),
     const SiteLink('GitHub', Brand.github),
   ];
 
