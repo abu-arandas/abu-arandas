@@ -19,6 +19,7 @@ const ar = <String, String>{
   'Email': 'البريد الإلكتروني',
   'Facebook': 'فيسبوك',
   'GitHub': 'GitHub',
+  'LinkedIn': 'لينكدإن',
   '© @year @name. Built with Flutter.': '© @year @name. صُنع بـ Flutter.',
 
   // Blocks

@@ -12,6 +12,7 @@ Custom platforms, AI agents and system upgrades for companies · Zirr, our ERP, 
 [![Book a free call on WhatsApp](https://img.shields.io/badge/WhatsApp-Book_a_free_call-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/962791568798?text=Hi%20Arandas%20Tech%20team%2C%20I%20found%20you%20on%20GitHub.)
 [![Visit the Arandas Tech website](https://img.shields.io/badge/Website-arandas.tech-0E5E6F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://arandas.tech)
 [![Follow Arandas Tech on Facebook](https://img.shields.io/badge/Facebook-Arandas_Tech-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/arandas.tech)
+[![Follow Ehab Arandas on LinkedIn](https://img.shields.io/badge/LinkedIn-Ehab_Arandas-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abu00arandas/)
 
 </div>
 
@@ -98,10 +99,10 @@ The Flutter and Supabase template every Arandas Tech system starts from: one fol
 
 نعمل مع الشركات والمجموعات متعددة الفروع: نبني المنصات والتطبيقات المخصّصة لأندرويد وiOS والويب وسطح المكتب، ونُصلح الأنظمة الحالية ونطوّرها، ونضيف وكلاء ذكاء اصطناعي يرفعون العمل المتكرر عن فريقك، ونقدّم خطط دعم شهرية بعد الإطلاق.
 
-**زِرّ** منظومتنا لإدارة الأعمال: **زِرّ للتجزئة** نظام ERP لشركات التجزئة، و**زِرّ كاشير** نقاط بيع لمجموعات التجزئة والمطاعم تستمر في البيع دون إنترنت ([جرّب الديمو](https://pos-sage-one.vercel.app))، و**زِرّ بوتيك** للتجارة الإلكترونية. وقريباً **زِرّ فواتير** للفوترة الإلكترونية عبر نظام جو فوترة.
+**زِرّ** منظومتنا لإدارة الأعمال: **زِرّ للتجزئة** نظام ERP لشركات التجزئة، و**زِرّ كاشير** نقاط بيع لمجموعات التجزئة والمطاعم تستمر في البيع دون إنترنت ([جرّب الديمو](https://pos-sage-one.vercel.app))، و**زِرّ بوتيك** للتجارة الإلكترونية.
 
-زُر [موقعنا](https://arandas.tech)، وتابعنا على [فيسبوك](https://www.facebook.com/arandas.tech).
+زُر [موقعنا](https://arandas.tech)، وتابعنا على [فيسبوك](https://www.facebook.com/arandas.tech) و[لينكدإن](https://www.linkedin.com/in/abu00arandas/).
 
-لحجز مكالمة مجانية لشركتك، راسلنا على [واتساب](https://wa.me/962791568798?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20%D8%A3%D8%B1%D9%86%D8%AF%D8%B3%20%D8%AA%D9%83%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D8%A5%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%86%20GitHub.).
+لحجز مكالمة مجانية لشركتك، راسلنا على [واتساب](https://wa.me/962791568798?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20%D8%B9%D8%B1%D9%86%D8%AF%D8%B3%20%D9%84%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D8%A5%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%86%20GitHub.).
 
 </div>

@@ -310,6 +310,7 @@ class _Footer extends StatelessWidget {
                       Text('Elsewhere'.tr, style: theme.textTheme.titleSmall),
                       _FooterLink(label: 'WhatsApp'.tr, onTap: () => site.open(Brand.whatsAppLink())),
                       _FooterLink(label: 'Facebook'.tr, onTap: () => site.open(Brand.facebook)),
+                      _FooterLink(label: 'LinkedIn'.tr, onTap: () => site.open(Brand.linkedIn)),
                       _FooterLink(label: 'GitHub'.tr, onTap: () => site.open(Brand.github)),
                     ],
                   ),

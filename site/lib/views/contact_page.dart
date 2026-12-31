@@ -172,5 +172,5 @@ class _Elsewhere extends StatelessWidget {
     );
   }
 
-  static const _icons = {'WhatsApp': Icons.chat, 'Email': Icons.mail_outline, 'Facebook': Icons.facebook, 'GitHub': Icons.code};
+  static const _icons = {'WhatsApp': Icons.chat, 'Email': Icons.mail_outline, 'Facebook': Icons.facebook, 'LinkedIn': Icons.work_outline, 'GitHub': Icons.code};
 }
