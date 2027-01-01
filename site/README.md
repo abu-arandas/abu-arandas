@@ -1,7 +1,7 @@
 # Arandas Tech website
 
 The company's own site, in Arabic and English: Arandas Tech's services for companies (build, fix, automate), the Zirr
-business suite (Zirr Retail, Zirr POS, Zirr Boutique), case studies and a contact page. A Flutter web app
+business suite (Yaqa, Qassa, Zirr POS, Zirr Boutique), case studies and a contact page. A Flutter web app
 built from Zirr Starter's structure and rules. It needs no backend and
 no keys. Live at https://arandas.tech.
 
@@ -13,18 +13,23 @@ no keys. Live at https://arandas.tech.
 | --- | --- |
 | ![The Zirr line](docs/screenshots/en-zirr.jpg) | ![Services](docs/screenshots/en-services.jpg) |
 
+| Yaqa | Qassa |
+| --- | --- |
+| ![Yaqa](docs/screenshots/en-yaqa.jpg) | ![Qassa](docs/screenshots/en-qassa.jpg) |
+
 ## Pages
 
 | Address | Page |
 | --- | --- |
 | `/` | Home: what we do, the Zirr line, quality bar, recent case studies |
 | `/services` | Services for companies: platforms, AI agents, system rescue, modernization and support; the white-label team for agencies, ways to work, the six-step process, FAQ (`/agencies` still opens it) |
-| `/zirr` | The Zirr line: what the name means, a "which Zirr fits you?" finder, the three products (ERP, point of sale, commerce), why companies pick it, what is coming next |
-| `/zirr/retail` | Zirr Retail: features, what is in the box, "run by us" quoted per company, and licences with PayPal links (`/products/retail` still opens it) |
+| `/zirr` | The Zirr line: what the name means, a "which Zirr fits you?" finder, the four products, why companies pick it, questions |
+| `/zirr/yaqa` | Yaqa: features, what is in the box, "run by us" quoted per company, and licences with PayPal links. It was Zirr Retail until December 2026, so `/zirr/retail` and `/products/retail` still open it |
+| `/zirr/qassa` | Qassa: features, what the setup covers, the demo and the price per branch. The hosted service only: its code is not sold here |
 | `/zirr/pos` | Zirr POS: features, what we set up in each branch, the free 14-day pilot, the branch rollout (quoted per branch) and the developer licence |
-| `/zirr/boutique` | Zirr Boutique: features, what is in the box, the Regular and Extended licences (priced on request) |
+| `/zirr/boutique` | Zirr Boutique: features, what is in the box, the Regular and Extended licences with PayPal links |
 | `/work`, `/work/<slug>` | Case studies: `retail`, `vanguard` (Zirr Boutique), `starter`; then the Zirr line |
-| `/contact` | A form that opens WhatsApp with the visitor's message written, and the other links. `/contact?about=zirr-pos` (or `zirr-retail`, `zirr-boutique`) opens it on that product's demo |
+| `/contact` | A form that opens WhatsApp with the visitor's message written, and the other links. `/contact?about=zirr-pos` (or `yaqa`, `qassa`, `zirr-boutique`) opens it on that product's demo |
 | `/terms`, `/privacy`, `/refunds` | Terms of service, privacy policy, refund and cancellation policy (linked from every footer; card payment providers read them) |
 
 The site opens in Arabic when the visitor's browser asks for Arabic, otherwise in English; the button in the header
@@ -44,8 +49,8 @@ The pictures on the company's Facebook page and Google Business profile are in `
 
 ## Changing what it says
 
-- **Product prices:** `retailOffers`, `posOffers` and `boutiqueOffers` in `lib/config/content.dart`. Zirr Boutique's
-  licences and Zirr POS's developer licence are bought on WhatsApp (no PayPal link yet). Keep the prices in `web/index.html` (structured data for Google) in step.
+- **Product prices:** `yaqaOffers`, `qassaOffers`, `posOffers` and `boutiqueOffers` in `lib/config/content.dart`.
+  Zirr POS's developer licence is bought on WhatsApp (no PayPal link yet). Keep the prices in `web/index.html` (structured data for Google) in step.
 - **Text, offers, case studies, FAQ:** [`lib/config/content.dart`](lib/config/content.dart), in English.
 - **Arabic:** [`lib/l10n/ar.dart`](lib/l10n/ar.dart), keyed by the English. `node tool/check_arabic.mjs` fails when a text has
   no Arabic, or when an Arabic entry is left over.
@@ -69,7 +74,7 @@ The site is a marketing page, so it moves the most of all our apps, and everythi
   (`web/index.html`). Then the header slides down (first page only), the hero's title rises word by word, its orange
   stitch sews itself in and the picture is unveiled, all within about a second.
 - **On scroll:** each band's heading rises word by word and its contents follow; cards come in a step apart; the
-  figures on the home and Retail pages roll to their real values (the analyzer count counts down to zero). Each
+  figures on the home and Yaqa pages roll to their real values (the analyzer count counts down to zero). Each
   plays once.
 - **Under the pointer:** cards lift onto a soft shadow, price and case study cards lean toward the pointer, pictures
   lean in, icons give a little shake, footer links draw an orange underline, the main buttons are drawn to the

@@ -8,22 +8,23 @@ import '../widgets/blocks.dart';
 import '../widgets/motion.dart';
 import '../widgets/site_scaffold.dart';
 
-/// Zirr Retail: the online shop, back office and point of sale, sold as source code. Its public demo is the ERP House shop.
-class RetailPage extends StatelessWidget {
-  const RetailPage({super.key});
+/// Yaqa (Zirr Retail until December 2026): the online shop, back office and point of sale, run for a company or sold as
+/// source code. Its public demo runs in the browser with a made-up company.
+class YaqaPage extends StatelessWidget {
+  const YaqaPage({super.key});
 
   @override
   Widget build(BuildContext context) => SiteScaffold(
-    current: Routes.retail,
+    current: Routes.yaqa,
     sections: [
       PageHero(
-        eyebrow: 'Zirr Retail · ERP for retail companies',
+        eyebrow: 'Yaqa · ERP for retail companies',
         title: 'Your branches, stock, online shop and books in one system',
-        body: 'Zirr Retail runs a retail company end to end: a point of sale in every branch, stock across the warehouse and stores, purchasing, staff, the books and the online shop, on one database. We run it for you, or license the code to your developers.',
-        actions: Content.retailLinks.take(2).toList(),
-        image: 'assets/images/zirr-retail.jpg',
+        body: 'Yaqa runs a retail company end to end: a point of sale in every branch, stock across the warehouse and stores, purchasing, staff, the books and the online shop, on one database. We run it for you, or license the code to your developers.',
+        actions: Content.yaqaLinks.take(2).toList(),
+        image: 'assets/images/yaqa.jpg',
       ),
-      const PageSection(eyebrow: 'Features', title: 'One system instead of five', child: FeatureGrid(Content.retailFeatures)),
+      const PageSection(eyebrow: 'Features', title: 'One system instead of five', child: FeatureGrid(Content.yaqaFeatures)),
       PageSection(
         tinted: true,
         child: GridRow(
@@ -38,7 +39,7 @@ class RetailPage extends StatelessWidget {
                   const SizedBox(height: 8),
                   Text('What you get with the code'.tr, style: Theme.of(context).textTheme.headlineMedium),
                   const SizedBox(height: 24),
-                  const CheckList(Content.retailInTheBox),
+                  const CheckList(Content.yaqaInTheBox),
                 ],
               ),
             ),
@@ -53,9 +54,9 @@ class RetailPage extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const OfferGrid(Content.retailOffers, highlight: 2),
+            const OfferGrid(Content.yaqaOffers, highlight: 2),
             const SizedBox(height: 16),
-            LinkButtons([Content.retailLinks.last]),
+            LinkButtons([Content.yaqaLinks.last]),
           ],
         ),
       ),
@@ -64,7 +65,7 @@ class RetailPage extends StatelessWidget {
   );
 }
 
-/// Zirr Retail's numbers, as large figures.
+/// Yaqa's numbers, as large figures.
 class _Figures extends StatelessWidget {
   const _Figures();
 
@@ -73,7 +74,7 @@ class _Figures extends StatelessWidget {
     final theme = Theme.of(context);
     final figures = [
       ('100%', 'of tables behind row-level security, with SQL tests'.tr),
-      ('39', 'staff permissions, so each role sees only its own pages'.tr),
+      ('42', 'staff permissions, so each role sees only its own pages'.tr),
       ('2', 'currencies and countries, Jordan and the UAE'.tr),
       ('3', 'apps in one: the shop, the back office and the till'.tr),
     ];

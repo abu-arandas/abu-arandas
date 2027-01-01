@@ -11,7 +11,7 @@ class Content {
   static const homeStats = [
     ('2021', 'building business apps for clients'),
     ('4', 'platforms from one codebase: Android, iOS, web and desktop'),
-    ('3', 'Zirr products live: ERP, point of sale and commerce'),
+    ('4', 'products live: retail ERP, salons, point of sale and commerce'),
     ('2', 'languages in every build, Arabic and English'),
   ];
 
@@ -32,7 +32,7 @@ class Content {
       'System rescue and upgrades',
       'Audits, fixes and new features for the system you already run, or a move from an old one to a modern stack.',
     ),
-    Feature(Glyph.store, 'Zirr for companies with branches', 'Our ready-made ERP, point of sale and commerce suite, set up and supported by us.'),
+    Feature(Glyph.store, 'Zirr for companies with branches', 'Our ready-made systems for retail, salons, tills and online stores, set up and supported by us.'),
   ];
 
   // ---------------------------------------------------------------- Services
@@ -149,16 +149,28 @@ class Content {
   /// Every product in the Zirr line, for the Zirr page and the home page. Each card opens its own page or live demo.
   static const zirrProducts = [
     CaseStudy(
-      slug: 'zirr-retail',
-      title: 'Zirr Retail',
+      slug: 'yaqa',
+      title: 'Yaqa',
       sector: 'ERP for retail',
       summary: 'ERP for retail companies: stock across the warehouse and every branch, buying, staff, the books and an online shop, on one database.',
       challenge: '',
       built: [],
       results: [],
       stack: ['Flutter', 'Supabase'],
-      image: 'assets/images/zirr-retail.jpg',
-      links: [SiteLink('See Zirr Retail', Routes.retail)],
+      image: 'assets/images/yaqa.jpg',
+      links: [SiteLink('See Yaqa', Routes.yaqa)],
+    ),
+    CaseStudy(
+      slug: 'qassa',
+      title: 'Qassa',
+      sector: 'Barber shops and salons',
+      summary: 'Runs barber and salon chains: bookings and walk-ins at every branch, checkout with commissions, stock, reports and an online booking page.',
+      challenge: '',
+      built: [],
+      results: [],
+      stack: ['Flutter', 'Supabase'],
+      image: 'assets/images/qassa.jpg',
+      links: [SiteLink('See Qassa', Routes.qassa)],
     ),
     CaseStudy(
       slug: 'zirr-pos',
@@ -190,11 +202,7 @@ class Content {
   /// Why companies pick Zirr, on the Zirr page.
   static const zirrReasons = [
     Feature(Glyph.language, 'Arabic first, English too', 'Every screen, receipt and email in both languages, right to left where it should be.'),
-    Feature(
-      Glyph.receipt,
-      'Ready for Jordan',
-      'Jordanian dinars and the personal data protection law in every product, and JoFotara e-invoices in Zirr Retail.',
-    ),
+    Feature(Glyph.receipt, 'Ready for Jordan', 'Jordanian dinars and the personal data protection law in every product, and JoFotara e-invoices in Yaqa.'),
     Feature(Glyph.pos, 'Branches keep selling offline', 'Each till saves its sales on the device first and sends them when the internet is back.'),
     Feature(Glyph.code, 'Run by us, or by your team', 'We set Zirr up and run it for you, or license the source code to your own developers.'),
     Feature(Glyph.handshake, 'People you can call', 'Made in Amman by Arandas Tech. Ask on WhatsApp and a developer answers.'),
@@ -206,8 +214,13 @@ class Content {
   static const zirrFits = [
     ZirrFit(
       'Retail stores and a warehouse',
-      slug: 'zirr-retail',
+      slug: 'yaqa',
       why: 'One stock ledger for the warehouse and every branch, with transfers, purchase orders, the books and an online shop.',
+    ),
+    ZirrFit(
+      'Barber shops or salons',
+      slug: 'qassa',
+      why: 'Bookings, walk-ins, commissions and stock in every branch, and a booking page your clients open from Instagram or WhatsApp.',
     ),
     ZirrFit(
       'Restaurants or cafés in several branches',
@@ -222,16 +235,16 @@ class Content {
   static const zirrFaqs = [
     Faq(
       'Can we try it before we pay?',
-      'Yes. Zirr POS has a free 14-day pilot in one of your branches, and you can open Zirr POS, the Zirr Retail shop and the Zirr Boutique store online right now, with nothing to install.',
+      'Yes. Yaqa and Qassa each have a demo with sample data that you can open right now, with nothing to install or sign up for. The Zirr Boutique store is online too, and Zirr POS has a free 14-day pilot in one of your branches.',
     ),
     Faq(
       'What happens when the internet drops?',
-      'Zirr POS keeps selling. Each sale is saved on the device first and sent once the internet is back. The online shops need the internet, like any website.',
+      'Zirr POS keeps selling. Each sale is saved on the device first and sent once the internet is back. Qassa and the online shops need the internet, like any website.',
     ),
     Faq('Is it in Arabic?', 'Yes. Every Zirr product works in Arabic and English, right to left where it should be, and Zirr POS prints Arabic receipts.'),
     Faq(
       'Does it send e-invoices to JoFotara?',
-      'Yes. Zirr Retail sends every sale to Jordan’s national e-invoicing system, with its QR code on the receipt. For Zirr POS or Zirr Boutique, ask us about adding it.',
+      'Yes. Yaqa sends every sale to Jordan’s national e-invoicing system, with its QR code on the receipt. For Qassa, Zirr POS or Zirr Boutique, ask us about it.',
     ),
     Faq(
       'Who owns the code?',
@@ -332,18 +345,18 @@ class Content {
 
   static const boutiqueLinks = [SiteLink('Open the store', 'https://zirr-boutique.vercel.app'), SiteLink('Book a free demo', '/contact?about=zirr-boutique')];
 
-  // ---------------------------------------------------------------- Zirr Retail
+  // ---------------------------------------------------------------- Yaqa (Zirr Retail until December 2026)
 
-  static const retailFeatures = [
+  static const yaqaFeatures = [
     Feature(Glyph.store, 'Online shop', 'Live stock per size, search and filters, checkout, order tracking, returns and loyalty points.'),
     Feature(Glyph.pos, 'Point of sale', 'A till for every branch: barcodes, split payments, returns and cash-up.'),
     Feature(Glyph.stock, 'Stock across stores', 'One stock ledger for the warehouse and every store, with transfers, counts and purchase orders.'),
     Feature(Glyph.chart, 'Books and dashboards', 'Sales, margins and profit and loss per store, on the same data as the shop.'),
-    Feature(Glyph.lock, 'Staff and permissions', '39 staff permissions and two-step sign-in, with each role seeing only its own pages.'),
+    Feature(Glyph.lock, 'Staff and permissions', '42 staff permissions and two-step sign-in, with each role seeing only its own pages.'),
     Feature(Glyph.receipt, 'JoFotara e-invoices', 'Each sale goes to Jordan’s national e-invoicing system, with its QR code on the receipt.'),
   ];
 
-  static const retailInTheBox = [
+  static const yaqaInTheBox = [
     'The full Flutter source code: shop, back office and point of sale',
     'Supabase migrations with row-level security and SQL tests',
     'Strict lint rules with zero analyzer issues, and CI that keeps it that way',
@@ -351,7 +364,7 @@ class Content {
     'English and Arabic, light and dark, on phones, tablets and laptops',
   ];
 
-  static const retailOffers = [
+  static const yaqaOffers = [
     Offer(
       name: 'Developer licence',
       price: r'$59',
@@ -374,15 +387,66 @@ class Content {
     ),
   ];
 
-  static const retailLinks = [
-    SiteLink('Visit the live shop', 'https://erp-house.vercel.app'),
-    // There is no public back office (its pages need a staff sign-in), so visitors book a walkthrough instead.
-    SiteLink(
-      'Book a back-office walkthrough',
-      'https://wa.me/962791568798?text=Hi%2C%20I%20would%20like%20a%20walkthrough%20of%20the%20Zirr%20Retail%20back%20office.',
-    ),
-    SiteLink('Compare licences', 'https://erp-house.vercel.app/software#pricing'),
+  static const yaqaLinks = [
+    // The demo runs in the visitor's browser with a made-up company; the bar at its foot signs in as a cashier, a
+    // manager, the owner and others.
+    SiteLink('Try the demo', 'https://yaqa.vercel.app/demo'),
+    SiteLink('Book a free demo', '/contact?about=yaqa'),
+    SiteLink('Compare licences', 'https://yaqa.vercel.app/software#pricing'),
   ];
+
+  // ---------------------------------------------------------------- Qassa
+
+  static const qassaFeatures = [
+    Feature(Glyph.calendar, 'A calendar without double bookings', 'A day per branch with a column for each barber. Two people can never book the same time.'),
+    Feature(
+      Glyph.phone,
+      'A booking page for your clients',
+      'They open it from Instagram or WhatsApp, pick a branch, a barber and a free time, and book with a name and mobile.',
+    ),
+    Feature(Glyph.team, 'Walk-ins in order', 'A numbered queue per branch with a wait estimate, and one tap for a barber to call the next client.'),
+    Feature(
+      Glyph.receipt,
+      'Checkout with commissions',
+      'Services, products, packages, gift cards and tips on one bill, with each person’s commission worked out.',
+    ),
+    Feature(Glyph.stock, 'Stock in every branch', 'What is on hand, deliveries, counts and transfers between branches. Each sale takes its products off.'),
+    Feature(Glyph.chart, 'The whole chain on one page', 'Takings, average ticket, no-shows and commission due, by day, branch and person.'),
+  ];
+
+  /// What the setup price covers, as approved on 12 December 2026.
+  static const qassaInTheBox = [
+    'Your branches, their hours and your team',
+    'Services, prices and packages in Arabic and English',
+    'Your clients brought over from a sheet',
+    'A login for each person: manager, front desk or their own chair',
+    'One training session in each branch',
+  ];
+
+  /// The price of the hosted service, approved by the owner on 12 December 2026. The code is not sold here.
+  static const qassaOffers = [
+    Offer(
+      name: 'Try it first',
+      price: 'Free demo',
+      summary: 'A made-up chain with its calendar, team, clients and sales, in your browser.',
+      points: ['Nothing to install or sign up for', 'See it as the owner, the front desk or a barber', 'We walk you through it on a call if you like'],
+      link: SiteLink('Open the demo', 'https://qassa-salon.vercel.app/demo'),
+    ),
+    Offer(
+      name: 'Run by us',
+      price: '39 JOD per branch a month',
+      summary: 'For barber and salon chains with two branches or more, billed once a year.',
+      points: [
+        'Every branch, person and client in one place',
+        'Hosting, updates and support included',
+        'Setup and training for 250 JOD, once per chain',
+        '20% off when you run another of our products',
+      ],
+      link: SiteLink('Book a free demo', '/contact?about=qassa'),
+    ),
+  ];
+
+  static const qassaLinks = [SiteLink('Try the demo', 'https://qassa-salon.vercel.app/demo'), SiteLink('Book a free demo', '/contact?about=qassa')];
 
   // ---------------------------------------------------------------- Case studies
 
@@ -403,11 +467,11 @@ class Content {
       results: [
         'One database for the shop, the stores and the books',
         'Every table behind row-level security, proven by SQL tests',
-        'Now sold as source code, as Zirr Retail',
+        'Now sold as source code, as Yaqa',
       ],
       stack: ['Flutter', 'Dart', 'GetX', 'Supabase', 'PostgreSQL'],
-      image: 'assets/images/zirr-retail.jpg',
-      links: [SiteLink('Visit the live shop', 'https://erp-house.vercel.app'), SiteLink('See Zirr Retail', Routes.retail)],
+      image: 'assets/images/yaqa.jpg',
+      links: [SiteLink('Visit the live shop', 'https://yaqa.vercel.app'), SiteLink('See Yaqa', Routes.yaqa)],
     ),
     CaseStudy(
       slug: 'vanguard',
@@ -468,7 +532,8 @@ class Content {
     'An AI agent or automation',
     'Fixing or upgrading our current system',
     'White-label work for an agency',
-    'A demo of Zirr Retail',
+    'A demo of Yaqa',
+    'A demo of Qassa',
     'A demo of Zirr POS',
     'A demo of Zirr Boutique',
     'A Zirr product',
@@ -477,7 +542,9 @@ class Content {
 
   /// What the contact form is about when a page opens it as `/contact?about=<slug>`: a product's demo.
   static const projectTypeFor = [
-    (slug: 'zirr-retail', type: 'A demo of Zirr Retail'),
+    (slug: 'yaqa', type: 'A demo of Yaqa'),
+    (slug: 'zirr-retail', type: 'A demo of Yaqa'), // its name until December 2026, in links people may have kept
+    (slug: 'qassa', type: 'A demo of Qassa'),
     (slug: 'zirr-pos', type: 'A demo of Zirr POS'),
     (slug: 'zirr-boutique', type: 'A demo of Zirr Boutique'),
   ];
@@ -598,24 +665,26 @@ class Content {
       ...qualityBar,
       ...agencyBenefits,
       ...agencySteps,
-      ...retailFeatures,
+      ...yaqaFeatures,
+      ...qassaFeatures,
       ...posFeatures,
       ...boutiqueFeatures,
     ]) {
       yield f.title;
       yield f.body;
     }
-    for (final o in [...agencyOffers, ...retailOffers, ...posOffers, ...boutiqueOffers]) {
+    for (final o in [...agencyOffers, ...yaqaOffers, ...qassaOffers, ...posOffers, ...boutiqueOffers]) {
       yield* [o.name, o.price, o.summary, ...o.points];
       if (o.link != null) yield o.link!.label;
     }
     for (final q in [...agencyFaqs, ...zirrFaqs]) yield* [q.question, q.answer];
     yield* agencyIncludes;
-    yield* retailInTheBox;
+    yield* yaqaInTheBox;
+    yield* qassaInTheBox;
     yield* posInTheBox;
     yield* boutiqueInTheBox;
     for (final f in zirrFits) yield* [f.shop, f.why];
-    for (final l in [...retailLinks, ...posLinks, ...boutiqueLinks, ...contactLinks]) yield l.label;
+    for (final l in [...yaqaLinks, ...qassaLinks, ...posLinks, ...boutiqueLinks, ...contactLinks]) yield l.label;
     for (final c in [...caseStudies, ...zirrProducts]) {
       yield* [c.title, c.sector, c.summary, ...c.built, ...c.results, for (final l in c.links) l.label];
       if (c.challenge.isNotEmpty) yield c.challenge;
