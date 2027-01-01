@@ -44,7 +44,7 @@ class Brand {
   static const String? email = null;
 
   static const facebook = 'https://www.facebook.com/arandas.tech';
-  static const linkedIn = 'https://www.linkedin.com/in/abu00arandas/';
+  static const linkedIn = 'https://www.linkedin.com/company/arandas-tech';
   static const github = 'https://github.com/abu-arandas';
 
   /// Where the company works from, for the footer and the contact page.

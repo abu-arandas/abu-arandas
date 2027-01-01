@@ -41,7 +41,8 @@ const ar = <String, String>{
   'All case studies': 'كل دراسات الحالة',
 
   // Services
-  'Zirr Retail': 'زِرّ للتجزئة',
+  'Yaqa': 'ياقة',
+  'Qassa': 'قَصّة',
 
   // Quality bar
   'Checked on every change': 'مفحوص عند كل تغيير',
@@ -97,9 +98,9 @@ const ar = <String, String>{
   'Send the brief on WhatsApp. We sign an NDA first if you need one, and quote within two working days.':
       'أرسل الفكرة على واتساب. نوقّع اتفاقية سرية أولاً إن احتجت، ونرسل السعر خلال يومَي عمل.',
 
-  // Zirr Retail
+  // Yaqa
   'Visit the live shop': 'زُر المتجر المباشر',
-  'Book a back-office walkthrough': 'احجز جولة في لوحة الإدارة',
+  'Try the demo': 'جرّب الديمو',
   'Compare licences': 'قارن التراخيص',
   'Features': 'المزايا',
   'One system instead of five': 'نظام واحد بدل خمسة',
@@ -114,7 +115,7 @@ const ar = <String, String>{
   'Books and dashboards': 'الحسابات ولوحات المتابعة',
   'Sales, margins and profit and loss per store, on the same data as the shop.': 'المبيعات والهوامش والأرباح والخسائر لكل فرع، من بيانات المتجر نفسها.',
   'Staff and permissions': 'الموظفون والصلاحيات',
-  '39 staff permissions and two-step sign-in, with each role seeing only its own pages.': '39 صلاحية للموظفين وتسجيل دخول بخطوتين، وكل دور يرى صفحاته فقط.',
+  '42 staff permissions and two-step sign-in, with each role seeing only its own pages.': '42 صلاحية للموظفين وتسجيل دخول بخطوتين، وكل دور يرى صفحاته فقط.',
   'JoFotara e-invoices': 'فواتير جو فوترة',
   'Each sale goes to Jordan’s national e-invoicing system, with its QR code on the receipt.':
       'كل عملية بيع تُرسل إلى نظام الفوترة الوطني في الأردن، مع رمز QR على الإيصال.',
@@ -169,8 +170,8 @@ const ar = <String, String>{
   'JoFotara e-invoices for every sale': 'فاتورة جو فوترة لكل عملية بيع',
   'One database for the shop, the stores and the books': 'قاعدة بيانات واحدة للمتجر والفروع والحسابات',
   'Every table behind row-level security, proven by SQL tests': 'كل جدول محمي بأمان على مستوى الصفوف، تثبته اختبارات SQL',
-  'Now sold as source code, as Zirr Retail': 'يُباع الآن ككود مصدري باسم زِرّ للتجزئة',
-  'See Zirr Retail': 'تعرّف على زِرّ للتجزئة',
+  'Now sold as source code, as Yaqa': 'يُباع الآن ككود مصدري باسم ياقة',
+  'See Yaqa': 'تعرّف على ياقة',
   'A premium fashion store with its own back office': 'متجر أزياء راقٍ بلوحة إدارة خاصة',
   'E-commerce': 'التجارة الإلكترونية',
   'An editorial Flutter Web storefront with colour and size variants, promotion rules and card checkout, and an admin panel for the team.':
@@ -423,14 +424,15 @@ const ar = <String, String>{
   'An editorial store with colour and size variants, promotion codes and card checkout.': 'متجر بأسلوب المجلات مع ألوان ومقاسات وأكواد خصم ودفع بالبطاقة.',
 
   // Contact: demos
-  'A demo of Zirr Retail': 'عرض لزِرّ للتجزئة',
+  'A demo of Yaqa': 'عرض لنظام ياقة',
+  'A demo of Qassa': 'عرض لنظام قَصّة',
   'A demo of Zirr POS': 'عرض لزِرّ كاشير',
   'A demo of Zirr Boutique': 'عرض لزِرّ بوتيك',
 
   // Zirr questions
   'What happens when the internet drops?': 'شو بصير إذا انقطع الإنترنت؟',
-  'Zirr POS keeps selling. Each sale is saved on the device first and sent once the internet is back. The online shops need the internet, like any website.':
-      'زِرّ كاشير يكمّل البيع. كل عملية بيع تُحفظ على الجهاز أولاً وتُرسل لما يرجع الإنترنت. أما المتاجر الإلكترونية فتحتاج الإنترنت مثل أي موقع.',
+  'Zirr POS keeps selling. Each sale is saved on the device first and sent once the internet is back. Qassa and the online shops need the internet, like any website.':
+      'زِرّ كاشير يكمّل البيع. كل عملية بيع تُحفظ على الجهاز أولاً وتُرسل لما يرجع الإنترنت. أما قَصّة والمتاجر الإلكترونية فتحتاج الإنترنت مثل أي موقع.',
   'Is it in Arabic?': 'هل هو بالعربي؟',
   'Yes. Every Zirr product works in Arabic and English, right to left where it should be, and Zirr POS prints Arabic receipts.':
       'نعم. كل منتجات زِرّ تعمل بالعربي والإنجليزي، من اليمين إلى اليسار حيث يلزم، وزِرّ كاشير يطبع إيصالات بالعربي.',
@@ -442,12 +444,12 @@ const ar = <String, String>{
   'Zirr Boutique · commerce for fashion brands': 'زِرّ بوتيك · تجارة إلكترونية لعلامات الأزياء',
   'Arandas Tech · Build. Fix. Automate.': 'عرندس للتكنولوجيا · نبني. نُصلح. نُؤتمت.',
   'Software that runs your company, in Arabic and English': 'برمجيات تُدير شركتك، بالعربية والإنجليزية',
-  'We build custom platforms and AI agents for companies and multi-branch businesses, fix and upgrade the systems you already run, and make Zirr, our ERP, point of sale and commerce suite.': 'نبني المنصات المخصّصة ووكلاء الذكاء الاصطناعي للشركات والمجموعات متعددة الفروع، ونُصلح الأنظمة التي تعمل عليها ونطوّرها، ونصنع زِرّ، منظومتنا لتخطيط الموارد ونقاط البيع والتجارة الإلكترونية.',
+  'We build custom platforms and AI agents for companies and multi-branch businesses, fix and upgrade the systems you already run, and make Zirr, our ready-made systems for retail, salons, tills and online stores.': 'نبني المنصات المخصّصة ووكلاء الذكاء الاصطناعي للشركات والمجموعات متعددة الفروع، ونُصلح الأنظمة التي تعمل عليها ونطوّرها، ونصنع زِرّ، أنظمتنا الجاهزة للتجزئة والصالونات ونقاط البيع والمتاجر الإلكترونية.',
   'See our services': 'اطّلع على خدماتنا',
   'Four ways we help companies': 'أربع طرق نخدم بها الشركات',
   'Zirr, our business suite': 'زِرّ، منظومتنا لإدارة الأعمال',
-  'Ready-made systems for retail and food groups with several branches: ERP, point of sale and online commerce, in Arabic and English.':
-      'أنظمة جاهزة لمجموعات التجزئة والمطاعم متعددة الفروع: تخطيط موارد المؤسسة ونقاط البيع والتجارة الإلكترونية، بالعربية والإنجليزية.',
+  'Ready-made systems for companies with several branches: retail, salons, restaurants and online stores, in Arabic and English.':
+      'أنظمة جاهزة للشركات متعددة الفروع: التجزئة والصالونات والمطاعم والمتاجر الإلكترونية، بالعربية والإنجليزية.',
   'What every system ships with': 'ما يأتي مع كل نظام',
   'The same rules hold for our own products and for the systems we build for you.': 'القواعد نفسها تسري على منتجاتنا وعلى الأنظمة التي نبنيها لك.',
   'What we do in each branch': 'ما ننجزه في كل فرع',
@@ -460,9 +462,9 @@ const ar = <String, String>{
   'Want to see it in your branches?': 'تريد أن تراه في فروعك؟',
   'We show you the till on a call, or at one of your branches in Amman, in Arabic or English.':
       'نعرض لك نظام الكاشير في مكالمة، أو في أحد فروعك في عمّان، بالعربية أو الإنجليزية.',
-  'Zirr Retail · ERP for retail companies': 'زِرّ للتجزئة · نظام ERP لشركات التجزئة',
+  'Yaqa · ERP for retail companies': 'ياقة · نظام ERP لشركات التجزئة',
   'Your branches, stock, online shop and books in one system': 'فروعك ومخزونك ومتجرك الإلكتروني وحساباتك في نظام واحد',
-  'Zirr Retail runs a retail company end to end: a point of sale in every branch, stock across the warehouse and stores, purchasing, staff, the books and the online shop, on one database. We run it for you, or license the code to your developers.': 'يدير زِرّ للتجزئة شركة التجزئة من أولها لآخرها: نقطة بيع في كل فرع، ومخزون المستودع والفروع، والمشتريات، والموظفون، والحسابات، والمتجر الإلكتروني، على قاعدة بيانات واحدة. نشغّله لك، أو نرخّص الكود لمطوّريك.',
+  'Yaqa runs a retail company end to end: a point of sale in every branch, stock across the warehouse and stores, purchasing, staff, the books and the online shop, on one database. We run it for you, or license the code to your developers.': 'يدير نظام ياقة شركة التجزئة من أولها لآخرها: نقطة بيع في كل فرع، ومخزون المستودع والفروع، والمشتريات، والموظفون، والحسابات، والمتجر الإلكتروني، على قاعدة بيانات واحدة. نشغّله لك، أو نرخّص الكود لمطوّريك.',
   'Ways to get it': 'طرق الحصول عليه',
   'We run it for you, or your developers do': 'نشغّله لك، أو يشغّله مطوّروك',
   'We set it up and run it for your company, quoted by the number of branches. Code licences are paid through PayPal and arrive by email within 24 hours.':
@@ -489,7 +491,7 @@ const ar = <String, String>{
       'شركة برمجيات في عمّان. نبني برمجيات الأعمال للشركات ونُصلحها ونُؤتمتها، ونصنع زِرّ.',
   'building business apps for clients': 'منذ هذا العام نبني تطبيقات الأعمال للعملاء',
   'platforms from one codebase: Android, iOS, web and desktop': 'منصات من كود واحد: أندرويد وiOS والويب وسطح المكتب',
-  'Zirr products live: ERP, point of sale and commerce': 'منتجات زِرّ تعمل الآن: ERP ونقاط البيع والتجارة الإلكترونية',
+  'products live: retail ERP, salons, point of sale and commerce': 'منتجات تعمل الآن: إدارة التجزئة والصالونات ونقاط البيع والتجارة الإلكترونية',
   'Custom platforms': 'منصات مخصّصة',
   'Customer apps, staff apps, client portals and internal systems for Android, iOS, web and desktop, from one codebase.':
       'تطبيقات للعملاء وللموظفين وبوابات عملاء وأنظمة داخلية لأندرويد وiOS والويب وسطح المكتب، من كود واحد.',
@@ -500,8 +502,8 @@ const ar = <String, String>{
   'Audits, fixes and new features for the system you already run, or a move from an old one to a modern stack.':
       'تدقيق وإصلاحات وميزات جديدة للنظام الذي تعمل عليه، أو انتقال من نظام قديم إلى تقنيات حديثة.',
   'Zirr for companies with branches': 'زِرّ للشركات متعددة الفروع',
-  'Our ready-made ERP, point of sale and commerce suite, set up and supported by us.':
-      'منظومتنا الجاهزة لتخطيط الموارد ونقاط البيع والتجارة الإلكترونية، نجهّزها وندعمها بأنفسنا.',
+  'Our ready-made systems for retail, salons, tills and online stores, set up and supported by us.':
+      'أنظمتنا الجاهزة للتجزئة والصالونات ونقاط البيع والمتاجر الإلكترونية، نجهّزها وندعمها بأنفسنا.',
   'A customer app, staff app, client portal or internal tool for Android, iOS, web and desktop, built once in Flutter.':
       'تطبيق للعملاء أو للموظفين، أو بوابة عملاء، أو أداة داخلية لأندرويد وiOS والويب وسطح المكتب، تُبنى مرة واحدة بـ Flutter.',
   'Back offices, portals and management dashboards in Flutter Web, or React when it fits better.':
@@ -590,7 +592,7 @@ const ar = <String, String>{
   'Barcodes, split payments, shifts and stock, installed and set up in each branch.': 'باركود ودفع مقسّم وورديات ومخزون، مثبّت ومجهّز في كل فرع.',
   'A brand that sells online': 'علامة تجارية تبيع أونلاين',
   'Can we try it before we pay?': 'هل نستطيع تجربته قبل الدفع؟',
-  'Yes. Zirr POS has a free 14-day pilot in one of your branches, and you can open Zirr POS, the Zirr Retail shop and the Zirr Boutique store online right now, with nothing to install.': 'نعم. زِرّ كاشير له تجربة مجانية لمدة 14 يوماً في أحد فروعك، ويمكنك فتح زِرّ كاشير ومتجر زِرّ للتجزئة ومتجر زِرّ بوتيك على الإنترنت الآن، دون تثبيت أي شيء.',
+  'Yes. Yaqa and Qassa each have a demo with sample data that you can open right now, with nothing to install or sign up for. The Zirr Boutique store is online too, and Zirr POS has a free 14-day pilot in one of your branches.': 'نعم. لكل من ياقة وقَصّة ديمو ببيانات تجريبية تفتحه الآن، دون تثبيت أو تسجيل. ومتجر زِرّ بوتيك مفتوح على الإنترنت أيضاً، ولزِرّ كاشير تجربة مجانية لمدة 14 يوماً في أحد فروعك.',
   'When we run Zirr for you, your data is yours and you can take it with you. A licence gives your developers the full source code for the company it covers; the product itself stays ours, so we can keep improving it.': 'حين نشغّل زِرّ لك، بياناتك ملكك وتستطيع أخذها معك. ويمنح الترخيص مطوّريك الكود المصدري كاملاً للشركة التي يغطيها، ويبقى المنتج نفسه ملكنا لنواصل تطويره.',
   'Who helps us after we start?': 'من يساعدنا بعد أن نبدأ؟',
   'Installed on each branch’s Windows PC, or opened in any browser': 'مثبّت على جهاز ويندوز في كل فرع، أو يُفتح من أي متصفح',
@@ -618,10 +620,65 @@ const ar = <String, String>{
   'Fixing or upgrading our current system': 'إصلاح نظامنا الحالي أو تطويره',
   'Services': 'خدماتنا',
   'Tell us what your company needs. We answer on WhatsApp within one working day.': 'أخبرنا بما تحتاجه شركتك. نردّ على واتساب خلال يوم عمل واحد.',
-  'Jordanian dinars and the personal data protection law in every product, and JoFotara e-invoices in Zirr Retail.':
-      'الدينار الأردني وقانون حماية البيانات الشخصية في كل منتج، وفواتير جو فوترة في زِرّ للتجزئة.',
-  'Yes. Zirr Retail sends every sale to Jordan’s national e-invoicing system, with its QR code on the receipt. For Zirr POS or Zirr Boutique, ask us about adding it.':
-      'نعم. زِرّ للتجزئة يرسل كل عملية بيع إلى نظام الفوترة الوطني في الأردن، مع رمز QR على الإيصال. لزِرّ كاشير أو زِرّ بوتيك، اسألنا عن إضافتها.',
-  'Zirr is our business suite: ERP for stock, buying and the books, a point of sale in every branch, online commerce and e-invoicing through JoFotara, in Arabic and English. Start with one product and add the others as you grow. Made, run and supported by Arandas Tech in Amman.': 'زِرّ منظومتنا لإدارة الأعمال: نظام ERP للمخزون والمشتريات والحسابات، ونقطة بيع في كل فرع، وتجارة إلكترونية، وفوترة إلكترونية عبر جو فوترة، بالعربية والإنجليزية. ابدأ بمنتج واحد وأضف البقية مع نموّك. تصنعه وتشغّله وتدعمه عرندس للتكنولوجيا في عمّان.',
-  'Three products, one team behind them': 'ثلاثة منتجات، وفريق واحد خلفها',
+  'Jordanian dinars and the personal data protection law in every product, and JoFotara e-invoices in Yaqa.':
+      'الدينار الأردني وقانون حماية البيانات الشخصية في كل منتج، وفواتير جو فوترة في ياقة.',
+  'Yes. Yaqa sends every sale to Jordan’s national e-invoicing system, with its QR code on the receipt. For Qassa, Zirr POS or Zirr Boutique, ask us about it.':
+      'نعم. نظام ياقة يرسل كل عملية بيع إلى نظام الفوترة الوطني في الأردن، مع رمز QR على الإيصال. ولقَصّة أو زِرّ كاشير أو زِرّ بوتيك، اسألنا عنها.',
+  'Zirr is our business suite: Yaqa for retail companies, Qassa for barber and salon chains, a point of sale in every branch and online commerce, in Arabic and English. Start with one product and add the others as you grow. Made, run and supported by Arandas Tech in Amman.': 'زِرّ منظومتنا لإدارة الأعمال: ياقة لشركات التجزئة، وقَصّة لسلاسل الحلاقة والصالونات، ونقطة بيع في كل فرع، وتجارة إلكترونية، بالعربية والإنجليزية. ابدأ بمنتج واحد وأضف البقية مع نموّك. تصنعه وتشغّله وتدعمه عرندس للتكنولوجيا في عمّان.',
+  'Four products, one team behind them': 'أربعة منتجات، وفريق واحد خلفها',
+  // Qassa
+  'See Qassa': 'تعرّف على قَصّة',
+  'Barber shops and salons': 'الحلاقة والصالونات',
+  'Runs barber and salon chains: bookings and walk-ins at every branch, checkout with commissions, stock, reports and an online booking page.':
+      'لإدارة سلاسل الحلاقة والصالونات: المواعيد والدور في كل فرع، والدفع مع العمولات، والمخزون، والتقارير، وصفحة حجز على الإنترنت.',
+  'Barber shops or salons': 'محلات حلاقة أو صالونات',
+  'Bookings, walk-ins, commissions and stock in every branch, and a booking page your clients open from Instagram or WhatsApp.':
+      'المواعيد والدور والعمولات والمخزون في كل فرع، وصفحة حجز يفتحها زبائنك من إنستغرام أو واتساب.',
+  'Qassa · for barber and salon chains': 'قَصّة · لسلاسل الحلاقة والصالونات',
+  'Every chair, in every branch, on one calendar': 'كل كرسي، في كل فرع، على جدول واحد',
+  'Qassa runs a barber or salon chain end to end: bookings and walk-ins at each branch, checkout with commissions, packages and points, stock, reports across the chain and a booking page your clients open from Instagram or WhatsApp.': 'يدير نظام قَصّة سلسلة الحلاقة أو الصالونات من أولها لآخرها: المواعيد والدور في كل فرع، والدفع مع العمولات والباقات والنقاط، والمخزون، وتقارير السلسلة كلها، وصفحة حجز يفتحها زبائنك من إنستغرام أو واتساب.',
+  'From the booking to the barber’s commission': 'من الحجز إلى عمولة الحلاق',
+  'A calendar without double bookings': 'جدول بلا مواعيد متضاربة',
+  'A day per branch with a column for each barber. Two people can never book the same time.': 'يوم لكل فرع وعمود لكل حلاق. ولا يمكن أن يحجز شخصان الوقت نفسه.',
+  'A booking page for your clients': 'صفحة حجز لزبائنك',
+  'They open it from Instagram or WhatsApp, pick a branch, a barber and a free time, and book with a name and mobile.':
+      'يفتحونها من إنستغرام أو واتساب، ويختارون الفرع والحلاق ووقتاً متاحاً، ويحجزون بالاسم ورقم الموبايل.',
+  'Walk-ins in order': 'الدور بالترتيب',
+  'A numbered queue per branch with a wait estimate, and one tap for a barber to call the next client.':
+      'دور مرقّم لكل فرع مع وقت انتظار تقديري، وبضغطة واحدة ينادي الحلاق الزبون التالي.',
+  'Checkout with commissions': 'الدفع مع العمولات',
+  'Services, products, packages, gift cards and tips on one bill, with each person’s commission worked out.':
+      'الخدمات والمنتجات والباقات وبطاقات الهدايا والإكراميات في فاتورة واحدة، مع حساب عمولة كل موظف.',
+  'Stock in every branch': 'المخزون في كل فرع',
+  'What is on hand, deliveries, counts and transfers between branches. Each sale takes its products off.':
+      'الكميات المتوفرة والتوريدات والجرد والتحويلات بين الفروع. وكل عملية بيع تخصم منتجاتها.',
+  'The whole chain on one page': 'السلسلة كلها في صفحة واحدة',
+  'Takings, average ticket, no-shows and commission due, by day, branch and person.':
+      'الدخل ومتوسط الفاتورة والغياب عن المواعيد والعمولات المستحقة، حسب اليوم والفرع والموظف.',
+  'What we do before your first booking': 'ما ننجزه قبل أول حجز',
+  'Your branches, their hours and your team': 'فروعك وأوقات دوامها وفريقك',
+  'Services, prices and packages in Arabic and English': 'الخدمات والأسعار والباقات بالعربية والإنجليزية',
+  'Your clients brought over from a sheet': 'نقل بيانات زبائنك من ملف جدول',
+  'A login for each person: manager, front desk or their own chair': 'حساب دخول لكل شخص: مدير أو استقبال أو كرسيه فقط',
+  'One training session in each branch': 'جلسة تدريب واحدة في كل فرع',
+  'Qassa in Arabic: the booking page on a phone and the day’s calendar': 'قَصّة بالعربية: صفحة الحجز على الجوال وجدول اليوم',
+  'Price': 'السعر',
+  'One price per branch, whatever the size of the team': 'سعر واحد لكل فرع، مهما كان عدد الفريق',
+  'No fee per chair and no share of your clients. You get a written quote before you pay anything.':
+      'بلا رسوم على كل كرسي وبلا نسبة من زبائنك. ويصلك عرض سعر مكتوب قبل أن تدفع أي شيء.',
+  'Try it first': 'جرّبه أولاً',
+  'Free demo': 'ديمو مجاني',
+  'A made-up chain with its calendar, team, clients and sales, in your browser.': 'سلسلة تجريبية بجدولها وفريقها وزبائنها ومبيعاتها، في متصفحك.',
+  'Nothing to install or sign up for': 'بلا تثبيت ولا تسجيل',
+  'See it as the owner, the front desk or a barber': 'شاهده كمالك أو موظف استقبال أو حلاق',
+  'We walk you through it on a call if you like': 'نشرحه لك في مكالمة إن أحببت',
+  'Open the demo': 'افتح الديمو',
+  '39 JOD per branch a month': '39 ديناراً للفرع شهرياً',
+  'For barber and salon chains with two branches or more, billed once a year.': 'لسلاسل الحلاقة والصالونات من فرعين فأكثر، ويُدفع مرة في السنة.',
+  'Every branch, person and client in one place': 'كل الفروع والموظفين والزبائن في مكان واحد',
+  'Setup and training for 250 JOD, once per chain': 'التجهيز والتدريب بـ250 ديناراً، مرة واحدة للسلسلة',
+  '20% off when you run another of our products': 'خصم 20% عند استخدام منتج آخر من منتجاتنا',
+  'Want to see it with your own branches?': 'تريد أن تراه بفروعك أنت؟',
+  'We show you Qassa on a call, or at one of your branches in Amman, in Arabic or English.':
+      'نعرض لك قَصّة في مكالمة، أو في أحد فروعك في عمّان، بالعربية أو الإنجليزية.',
 };

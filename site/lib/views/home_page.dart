@@ -20,9 +20,9 @@ class HomePage extends StatelessWidget {
       const PageHero(
         eyebrow: 'Arandas Tech · Build. Fix. Automate.',
         title: 'Software that runs your company, in Arabic and English',
-        body: 'We build custom platforms and AI agents for companies and multi-branch businesses, fix and upgrade the systems you already run, and make Zirr, our ERP, point of sale and commerce suite.',
+        body: 'We build custom platforms and AI agents for companies and multi-branch businesses, fix and upgrade the systems you already run, and make Zirr, our ready-made systems for retail, salons, tills and online stores.',
         actions: [SiteLink('See our services', Routes.services), SiteLink('Meet Zirr', Routes.zirr)],
-        image: 'assets/images/zirr-retail.jpg',
+        image: 'assets/images/yaqa.jpg',
       ),
       const _Stats(),
       const PageSection(eyebrow: 'What we do', title: 'Four ways we help companies', child: FeatureGrid(Content.services, columns: 4)),
@@ -30,11 +30,11 @@ class HomePage extends StatelessWidget {
         tinted: true,
         eyebrow: 'Our products',
         title: 'Zirr, our business suite',
-        subtitle: 'Ready-made systems for retail and food groups with several branches: ERP, point of sale and online commerce, in Arabic and English.',
+        subtitle: 'Ready-made systems for companies with several branches: retail, salons, restaurants and online stores, in Arabic and English.',
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            GridRow(gutter: 20, children: [for (final product in Content.zirrProducts) GridCol(md: 6, lg: 4, child: CaseStudyCard(product, hasPage: false))]),
+            GridRow(gutter: 20, children: [for (final product in Content.zirrProducts) GridCol(md: 6, lg: 3, child: CaseStudyCard(product, hasPage: false))]),
             const SizedBox(height: 24),
             const LinkButtons([SiteLink('Meet Zirr', Routes.zirr)]),
           ],

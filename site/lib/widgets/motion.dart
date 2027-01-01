@@ -12,7 +12,7 @@ import '../config/theme.dart';
 // The shop's motion. Blocks rise into view as they are scrolled to, headlines arrive word by word, things answer the
 // pointer and a few moments pop. All of it plays once, moves only position, size and opacity (and a clip for a picture
 // being uncovered), and with reduced motion shows the end at once. The back office keeps to [Appear], [HoverLift],
-// [PressScale] and [DrawnCheck]. The same kit as Zirr Retail's, on this app's tokens (AppMotion); see docs/BRAND.md,
+// [PressScale] and [DrawnCheck]. The same kit as Yaqa's, on this app's tokens (AppMotion); see docs/BRAND.md,
 // "Motion and voice".
 
 /// Whether the person has asked for less motion (on the web, the browser's "reduce motion" setting). Then everything
