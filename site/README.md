@@ -89,7 +89,7 @@ The site is a marketing page, so it moves the most of all our apps, and everythi
 
 ## Run and check
 
-Flutter 3.50.0, the version CI and `tool/vercel_build.sh` use.
+Flutter 3.50.0, the version CI and `tool/host_build.sh` use.
 
 ```bash
 flutter pub get
@@ -99,9 +99,20 @@ dart format lib tool && flutter analyze && tool/check_layers.sh && node tool/che
 
 Open each page at a phone's and a laptop's width in both languages before you deploy: no check does that for you.
 
-## Deploy on Vercel
+## Deploy on Cloudflare Pages
 
-Import the `abu-arandas` repository as a new project and set **Root Directory** to `site`. `vercel.json` runs
-`tool/vercel_build.sh` (which fetches Flutter), serves `build/web`, sends every unknown path to `index.html` and adds
-the headers the WebAssembly build needs. No environment variables. Locally, `node tool/serve.mjs 8080` serves a build
-the same way.
+The free plan allows business use. In Cloudflare, create a Pages project from the `abu-arandas` repository with:
+
+| Setting | Value |
+| --- | --- |
+| Production branch | `main` |
+| Root directory | `site` |
+| Build command | `bash tool/host_build.sh` (fetches Flutter, then builds) |
+| Build output directory | `build/web` |
+| Build watch paths | `site/*`, so a change to the company README builds nothing |
+
+No environment variables. `web/_headers` adds the headers that the WebAssembly build needs. There is no `404.html` on
+purpose: without one, Pages answers every unknown path with `index.html`, and the app shows the right page. Locally,
+`node tool/serve.mjs 8080` serves a build the same way.
+
+`vercel.json` stays for the old address, zirr-site.vercel.app, which sends its visitors to arandas.tech.

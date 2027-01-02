@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Builds the site on Vercel, whose build machines have no Flutter: fetches the SDK (skipped when .flutter already
-# holds this version), then builds into build/web, which vercel.json serves. The site needs no keys.
+# Builds the site on its host (Cloudflare Pages), whose build machines have no Flutter: fetches the SDK (skipped when
+# .flutter already holds this version), then builds into build/web, which the host serves. The site needs no keys.
 set -euo pipefail
 
 FLUTTER_VERSION=3.50.0
