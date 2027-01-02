@@ -37,7 +37,7 @@ class QassaPage extends StatelessWidget {
                 children: [
                   const Eyebrow('Set up for you'),
                   const SizedBox(height: 8),
-                  Text('What we do before your first booking'.tr, style: Theme.of(context).textTheme.headlineMedium),
+                  Semantics(header: true, child: Text('What we do before your first booking'.tr, style: Theme.of(context).textTheme.headlineMedium)),
                   const SizedBox(height: 24),
                   const CheckList(Content.qassaInTheBox),
                 ],

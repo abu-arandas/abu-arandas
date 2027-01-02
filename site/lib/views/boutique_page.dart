@@ -37,7 +37,7 @@ class BoutiquePage extends StatelessWidget {
                 children: [
                   const Eyebrow('In the box'),
                   const SizedBox(height: 8),
-                  Text('What you get with the code'.tr, style: Theme.of(context).textTheme.headlineMedium),
+                  Semantics(header: true, child: Text('What you get with the code'.tr, style: Theme.of(context).textTheme.headlineMedium)),
                   const SizedBox(height: 24),
                   const CheckList(Content.boutiqueInTheBox),
                 ],

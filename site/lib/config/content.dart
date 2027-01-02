@@ -562,7 +562,7 @@ class Content {
   // ---------------------------------------------------------------- Policies
 
   /// When the policies below last changed. Change it with them.
-  static const legalUpdated = 'Last updated 26 November 2026';
+  static const legalUpdated = 'Last updated 2 January 2027';
 
   /// The terms, privacy and refund pages, linked from every page's footer. Payment providers read them before they
   /// accept a shop, so they stay plain and match what the offers above promise.
@@ -605,7 +605,7 @@ class Content {
       parts: [
         LegalPart('What this site collects', [
           'Nothing that names you. The site has no accounts, no tracking cookies and no analytics. The contact form only writes a WhatsApp message on your own device; nothing reaches us until you send it from WhatsApp.',
-          'Like every website, the services that deliver the page (our host Vercel, and Google, which serves part of the page’s engine) see technical details such as your IP address while it loads.',
+          'Like every website, the services that deliver the page (our host Cloudflare, and Google, which serves part of the page’s engine) see technical details such as your IP address while it loads.',
         ]),
         LegalPart('What you send us', [
           'When you message us on WhatsApp, by email or on Facebook, we receive what you write and what those services show us, such as your name and number.',

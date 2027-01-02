@@ -89,7 +89,7 @@ The site is a marketing page, so it moves the most of all our apps, and everythi
 
 ## Run and check
 
-Flutter 3.50.0, the version CI and `tool/vercel_build.sh` use.
+Flutter 3.50.0, the version CI and `tool/host_build.sh` use.
 
 ```bash
 flutter pub get
@@ -99,9 +99,24 @@ dart format lib tool && flutter analyze && tool/check_layers.sh && node tool/che
 
 Open each page at a phone's and a laptop's width in both languages before you deploy: no check does that for you.
 
-## Deploy on Vercel
+## Deploy on Cloudflare
 
-Import the `abu-arandas` repository as a new project and set **Root Directory** to `site`. `vercel.json` runs
-`tool/vercel_build.sh` (which fetches Flutter), serves `build/web`, sends every unknown path to `index.html` and adds
-the headers the WebAssembly build needs. No environment variables. Locally, `node tool/serve.mjs 8080` serves a build
-the same way.
+The site is a Worker named `arandas-tech` that only serves files, on the free plan, which allows business use.
+[`wrangler.jsonc`](wrangler.jsonc) holds its settings, and `web/_headers` adds the headers that the WebAssembly build
+needs. There is no `404.html` on purpose: every unknown path gets `index.html`, and the app shows the right page.
+
+**A merge to `main` does not publish by itself** until the repository is connected to the Worker. To connect it, sign in
+to Cloudflare, open the Worker, then Settings, Builds, and choose the `abu-arandas` repository with:
+
+| Setting | Value |
+| --- | --- |
+| Production branch | `main` |
+| Root directory | `site` |
+| Build command | `bash tool/host_build.sh` (fetches Flutter, then builds) |
+| Deploy command | `npx wrangler deploy` |
+| Build watch paths | `site/*`, so a change to the company README builds nothing |
+
+No environment variables. From a computer that is signed in to Cloudflare, `flutter build web --release --wasm` and then
+`npx wrangler deploy` publish the site by hand. `node tool/serve.mjs 8080` serves a build the same way without an account.
+
+`vercel.json` stays for the old address, zirr-site.vercel.app, which sends its visitors to arandas.tech.

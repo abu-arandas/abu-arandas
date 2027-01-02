@@ -1,0 +1,8 @@
+# Cloudflare reads this file and adds these headers to every answer (README, "Deploy on Cloudflare").
+# The files keep their names between builds, so a browser must ask whether its copy is still the newest one. The two
+# Cross-Origin lines are what the WebAssembly build needs to draw on several threads.
+/*
+  Cache-Control: no-cache
+  X-Content-Type-Options: nosniff
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: credentialless

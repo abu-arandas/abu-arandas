@@ -269,7 +269,7 @@ const ar = <String, String>{
 
   // Policies
   'Policies': 'السياسات',
-  'Last updated 26 November 2026': 'آخر تحديث: 26 تشرين الثاني 2026',
+  'Last updated 2 January 2027': 'آخر تحديث: 2 كانون الثاني 2027',
   'Trade register number: @number': 'رقم السجل التجاري: @number',
   'Terms of service': 'شروط الخدمة',
   'The rules for using this site, buying a Zirr licence and working with us on a project.':
@@ -302,8 +302,8 @@ const ar = <String, String>{
   'What we learn about you, why, and what you can ask us to do with it.': 'ما نعرفه عنك، ولماذا، وما يمكنك أن تطلبه منّا بشأنه.',
   'What this site collects': 'ما يجمعه هذا الموقع',
   'Nothing that names you. The site has no accounts, no tracking cookies and no analytics. The contact form only writes a WhatsApp message on your own device; nothing reaches us until you send it from WhatsApp.': 'لا شيء يدلّ على هويتك. لا حسابات في الموقع، ولا ملفات تعريف ارتباط للتتبّع، ولا أدوات تحليلات. نموذج التواصل يكتب رسالة واتساب على جهازك فقط، ولا يصلنا شيء حتى ترسلها أنت من واتساب.',
-  'Like every website, the services that deliver the page (our host Vercel, and Google, which serves part of the page’s engine) see technical details such as your IP address while it loads.':
-      'وكأي موقع، ترى الخدمات التي توصل الصفحة إليك (مستضيفنا Vercel، وGoogle التي تقدّم جزءاً من محرّك الصفحة) تفاصيل تقنية مثل عنوان IP أثناء تحميلها.',
+  'Like every website, the services that deliver the page (our host Cloudflare, and Google, which serves part of the page’s engine) see technical details such as your IP address while it loads.':
+      'وكأي موقع، ترى الخدمات التي توصل الصفحة إليك (مستضيفنا Cloudflare، وGoogle التي تقدّم جزءاً من محرّك الصفحة) تفاصيل تقنية مثل عنوان IP أثناء تحميلها.',
   'What you send us': 'ما ترسله إلينا',
   'When you message us on WhatsApp, by email or on Facebook, we receive what you write and what those services show us, such as your name and number.':
       'عندما تراسلنا على واتساب أو بالبريد الإلكتروني أو على فيسبوك، يصلنا ما تكتبه وما تُظهره لنا تلك الخدمات، مثل اسمك ورقمك.',
