@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds the site on its host (Cloudflare Pages), whose build machines have no Flutter: fetches the SDK (skipped when
+# Builds the site on its host (Cloudflare), whose build machines have no Flutter: fetches the SDK (skipped when
 # .flutter already holds this version), then builds into build/web, which the host serves. The site needs no keys.
 set -euo pipefail
 

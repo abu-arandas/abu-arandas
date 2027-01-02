@@ -99,20 +99,24 @@ dart format lib tool && flutter analyze && tool/check_layers.sh && node tool/che
 
 Open each page at a phone's and a laptop's width in both languages before you deploy: no check does that for you.
 
-## Deploy on Cloudflare Pages
+## Deploy on Cloudflare
 
-The free plan allows business use. In Cloudflare, create a Pages project from the `abu-arandas` repository with:
+The site is a Worker named `arandas-tech` that only serves files, on the free plan, which allows business use.
+[`wrangler.jsonc`](wrangler.jsonc) holds its settings, and `web/_headers` adds the headers that the WebAssembly build
+needs. There is no `404.html` on purpose: every unknown path gets `index.html`, and the app shows the right page.
+
+**A merge to `main` does not publish by itself** until the repository is connected to the Worker. To connect it, sign in
+to Cloudflare, open the Worker, then Settings, Builds, and choose the `abu-arandas` repository with:
 
 | Setting | Value |
 | --- | --- |
 | Production branch | `main` |
 | Root directory | `site` |
 | Build command | `bash tool/host_build.sh` (fetches Flutter, then builds) |
-| Build output directory | `build/web` |
+| Deploy command | `npx wrangler deploy` |
 | Build watch paths | `site/*`, so a change to the company README builds nothing |
 
-No environment variables. `web/_headers` adds the headers that the WebAssembly build needs. There is no `404.html` on
-purpose: without one, Pages answers every unknown path with `index.html`, and the app shows the right page. Locally,
-`node tool/serve.mjs 8080` serves a build the same way.
+No environment variables. From a computer that is signed in to Cloudflare, `flutter build web --release --wasm` and then
+`npx wrangler deploy` publish the site by hand. `node tool/serve.mjs 8080` serves a build the same way without an account.
 
 `vercel.json` stays for the old address, zirr-site.vercel.app, which sends its visitors to arandas.tech.

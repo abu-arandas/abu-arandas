@@ -1,0 +1,13 @@
+// How Cloudflare serves the site (README, "Deploy on Cloudflare"): only files, no code of ours runs there.
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "arandas-tech",
+  "compatibility_date": "2026-12-15",
+  "workers_dev": false,
+  "routes": [{ "pattern": "arandas.tech", "custom_domain": true }],
+  "assets": {
+    "directory": "./build/web",
+    // Any path that is not a file gets index.html, and the app shows the right page.
+    "not_found_handling": "single-page-application"
+  }
+}
